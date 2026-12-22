@@ -498,9 +498,9 @@
    "name": "Amazon Ergo (batch)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000001334",
+    "completion": "0.000001412",
     "input_cache_read": "0.000000015",
-    "prompt": "0.000000439"
+    "prompt": "0.000000467"
    },
    "reasoning": {
     "default_enabled": true,
@@ -9479,9 +9479,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000015082",
+    "completion": "0.0000015581",
     "input_cache_read": "0.0000002",
-    "prompt": "0.000000888188"
+    "prompt": "0.000000802754"
    },
    "reasoning": {
     "default_effort": "high",
@@ -10391,9 +10391,90 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000046",
-    "input_cache_read": "0.000000009",
-    "prompt": "0.000000034"
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003",
+    "overrides": [
+     {
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003",
+      "prompt": "0.00000015",
+      "utc_days": [
+       "friday",
+       "monday",
+       "thursday",
+       "tuesday",
+       "wednesday"
+      ],
+      "utc_end": 0,
+      "utc_start": 1000
+     },
+     {
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003",
+      "prompt": "0.00000015",
+      "utc_days": [
+       "friday",
+       "monday",
+       "thursday",
+       "tuesday",
+       "wednesday"
+      ],
+      "utc_end": 100,
+      "utc_start": 0
+     },
+     {
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003",
+      "prompt": "0.00000015",
+      "utc_days": [
+       "friday",
+       "monday",
+       "thursday",
+       "tuesday",
+       "wednesday"
+      ],
+      "utc_end": 600,
+      "utc_start": 400
+     },
+     {
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003",
+      "prompt": "0.00000015",
+      "utc_days": [
+       "saturday",
+       "sunday"
+      ]
+     },
+     {
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006",
+      "prompt": "0.0000003",
+      "utc_days": [
+       "friday",
+       "monday",
+       "thursday",
+       "tuesday",
+       "wednesday"
+      ],
+      "utc_end": 1000,
+      "utc_start": 600
+     },
+     {
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006",
+      "prompt": "0.0000003",
+      "utc_days": [
+       "friday",
+       "monday",
+       "thursday",
+       "tuesday",
+       "wednesday"
+      ],
+      "utc_end": 400,
+      "utc_start": 100
+     }
+    ],
+    "prompt": "0.00000015"
    },
    "reasoning": {
     "default_effort": "high",
@@ -10435,7 +10516,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 393216
    }
   },
   {
@@ -10546,7 +10627,7 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000000194",
+    "completion": "0.000000134",
     "input_cache_read": "0.000000002",
     "prompt": "0.000000045"
    },
@@ -17568,7 +17649,8 @@
    "name": "Google: Gemma 3 27B",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000016",
+    "completion": "0.00000045",
+    "input_cache_read": "0.00000004",
     "prompt": "0.00000008"
    },
    "supported_parameters": [
@@ -17594,7 +17676,7 @@
    "top_provider": {
     "context_length": 131072,
     "is_moderated": false,
-    "max_completion_tokens": 16384
+    "max_completion_tokens": 117964
    }
   },
   {
@@ -22459,8 +22541,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "completion": "0.0000003",
@@ -22477,7 +22559,7 @@
       "utc_start": 100
      }
     ],
-    "prompt": "0.00000015"
+    "prompt": "0.000000075"
    },
    "reasoning": {
     "default_effort": "max",
@@ -27320,180 +27402,6 @@
     "tools",
     "top_k",
     "top_logprobs",
-    "top_p"
-   ],
-   "supported_voices": null,
-   "top_provider": {
-    "context_length": 262144,
-    "is_moderated": false,
-    "max_completion_tokens": 235929
-   }
-  },
-  {
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "instruct_type": null,
-    "modality": "text->text",
-    "output_modalities": [
-     "text"
-    ],
-    "tokenizer": "Other"
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "agentic_index": null,
-     "coding_agent_index": null,
-     "coding_index": null,
-     "cyber_index": null,
-     "decision_index": null,
-     "economics_index": null,
-     "engineering_index": null,
-     "finance_and_accounting_index": null,
-     "healthcare_and_medical_index": null,
-     "intelligence_index": null,
-     "legal_index": null,
-     "multilingual_index": null,
-     "openness_index": 47,
-     "strategy_and_ops_index": null
-    },
-    "design_arena": []
-   },
-   "canonical_slug": "nousresearch/hermes-4-405b",
-   "context_length": 131072,
-   "created": 1756235463,
-   "default_parameters": {},
-   "description": "Hermes 4 is a large-scale reasoning model built on Meta-Llama-3.1-405B and released by Nous Research. It introduces a hybrid reasoning mode, where the model can choose to deliberate internally with...",
-   "endpoints": [
-    "/api/v1/chat/completions",
-    "/api/v1/completions",
-    "/api/v1/messages",
-    "/api/v1/responses"
-   ],
-   "expiration_date": null,
-   "hugging_face_id": "NousResearch/Hermes-4-405B",
-   "id": "nousresearch/hermes-4-405b",
-   "is_open_weight": true,
-   "knowledge_cutoff": "2024-08-31",
-   "links": {
-    "details": "/api/v1/models/nousresearch/hermes-4-405b/endpoints"
-   },
-   "name": "Nous: Hermes 4 405B",
-   "per_request_limits": null,
-   "pricing": {
-    "completion": "0.000003",
-    "input_cache_read": "0.0000002",
-    "prompt": "0.000001"
-   },
-   "reasoning": {
-    "mandatory": false
-   },
-   "supported_parameters": [
-    "frequency_penalty",
-    "include_reasoning",
-    "logit_bias",
-    "logprobs",
-    "max_tokens",
-    "presence_penalty",
-    "reasoning",
-    "repetition_penalty",
-    "response_format",
-    "seed",
-    "stop",
-    "structured_outputs",
-    "temperature",
-    "top_k",
-    "top_logprobs",
-    "top_p"
-   ],
-   "supported_voices": null,
-   "top_provider": {
-    "context_length": 131072,
-    "is_moderated": false,
-    "max_completion_tokens": 117964
-   }
-  },
-  {
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "instruct_type": null,
-    "modality": "text->text",
-    "output_modalities": [
-     "text"
-    ],
-    "tokenizer": "Other"
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "agentic_index": null,
-     "coding_agent_index": null,
-     "coding_index": null,
-     "cyber_index": null,
-     "decision_index": null,
-     "economics_index": null,
-     "engineering_index": null,
-     "finance_and_accounting_index": null,
-     "healthcare_and_medical_index": null,
-     "intelligence_index": null,
-     "legal_index": null,
-     "multilingual_index": 61,
-     "openness_index": 83,
-     "strategy_and_ops_index": null
-    },
-    "design_arena": []
-   },
-   "canonical_slug": "nvidia/nemotron-3-nano-30b-a3b",
-   "context_length": 262144,
-   "created": 1765731275,
-   "default_parameters": {
-    "frequency_penalty": null,
-    "temperature": null,
-    "top_p": null
-   },
-   "description": "NVIDIA Nemotron 3 Nano 30B A3B is a small language MoE model with highest compute efficiency and accuracy for developers to build specialized agentic AI systems. The model is fully...",
-   "endpoints": [
-    "/api/v1/chat/completions",
-    "/api/v1/completions",
-    "/api/v1/messages",
-    "/api/v1/responses"
-   ],
-   "expiration_date": null,
-   "hugging_face_id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-   "id": "nvidia/nemotron-3-nano-30b-a3b",
-   "is_open_weight": true,
-   "knowledge_cutoff": null,
-   "links": {
-    "details": "/api/v1/models/nvidia/nemotron-3-nano-30b-a3b/endpoints"
-   },
-   "name": "NVIDIA: Nemotron 3 Nano 30B A3B",
-   "per_request_limits": null,
-   "pricing": {
-    "completion": "0.00000024",
-    "input_cache_read": "0.000000012",
-    "prompt": "0.00000006"
-   },
-   "reasoning": {
-    "mandatory": false
-   },
-   "supported_parameters": [
-    "frequency_penalty",
-    "include_reasoning",
-    "logit_bias",
-    "max_tokens",
-    "presence_penalty",
-    "reasoning",
-    "repetition_penalty",
-    "response_format",
-    "seed",
-    "stop",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_k",
     "top_p"
    ],
    "supported_voices": null,
@@ -42496,6 +42404,7 @@
     "max_completion_tokens",
     "max_tokens",
     "min_p",
+    "parallel_tool_calls",
     "presence_penalty",
     "reasoning",
     "repetition_penalty",
@@ -51624,9 +51533,9 @@
    "name": "Z.ai: GLM 5.1",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000003036",
-    "input_cache_read": "0.0000001794",
-    "prompt": "0.000000966"
+    "completion": "0.000004",
+    "input_cache_read": "0.0000002",
+    "prompt": "0.00000125"
    },
    "reasoning": {
     "default_enabled": true,
@@ -51653,9 +51562,9 @@
    ],
    "supported_voices": null,
    "top_provider": {
-    "context_length": 200000,
+    "context_length": 202752,
     "is_moderated": false,
-    "max_completion_tokens": 128000
+    "max_completion_tokens": 65535
    }
   },
   {
@@ -54400,9 +54309,90 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000046",
-    "input_cache_read": "0.000000009",
-    "prompt": "0.000000034"
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000003",
+    "overrides": [
+     {
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003",
+      "prompt": "0.00000015",
+      "utc_days": [
+       "friday",
+       "monday",
+       "thursday",
+       "tuesday",
+       "wednesday"
+      ],
+      "utc_end": 0,
+      "utc_start": 1000
+     },
+     {
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003",
+      "prompt": "0.00000015",
+      "utc_days": [
+       "friday",
+       "monday",
+       "thursday",
+       "tuesday",
+       "wednesday"
+      ],
+      "utc_end": 100,
+      "utc_start": 0
+     },
+     {
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003",
+      "prompt": "0.00000015",
+      "utc_days": [
+       "friday",
+       "monday",
+       "thursday",
+       "tuesday",
+       "wednesday"
+      ],
+      "utc_end": 600,
+      "utc_start": 400
+     },
+     {
+      "completion": "0.0000006",
+      "input_cache_read": "0.000000003",
+      "prompt": "0.00000015",
+      "utc_days": [
+       "saturday",
+       "sunday"
+      ]
+     },
+     {
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006",
+      "prompt": "0.0000003",
+      "utc_days": [
+       "friday",
+       "monday",
+       "thursday",
+       "tuesday",
+       "wednesday"
+      ],
+      "utc_end": 1000,
+      "utc_start": 600
+     },
+     {
+      "completion": "0.0000012",
+      "input_cache_read": "0.000000006",
+      "prompt": "0.0000003",
+      "utc_days": [
+       "friday",
+       "monday",
+       "thursday",
+       "tuesday",
+       "wednesday"
+      ],
+      "utc_end": 400,
+      "utc_start": 100
+     }
+    ],
+    "prompt": "0.00000015"
    },
    "reasoning": {
     "default_effort": "high",
@@ -54444,7 +54434,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 393216
    }
   },
   {
@@ -56626,5 +56616,5 @@
  "links": {
   "next": null
  },
- "total_count": 489
+ "total_count": 487
 }
