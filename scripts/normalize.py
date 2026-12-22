@@ -2,20 +2,21 @@
 
 Two outputs:
   data/current/prices.csv        - today's normalized snapshot (overwritten)
-  data/history/price_changes.csv - append-only; one row only when a price moves
+  data/history/price_changes/YYYY-MM.csv - append-only; one row only when a
+                                           price moves (see history.py)
 
 The change log is the actual dataset. Prices move rarely, so appending only on
 change keeps the repo small while still reconstructing a full step-function
 series for any key.
 """
 import csv, json, os, re
+import history
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
 CURRENT = os.path.join(ROOT, "data", "current", "prices.csv")
 META = os.path.join(ROOT, "data", "current", "meta.json")
-HISTORY = os.path.join(ROOT, "data", "history", "price_changes.csv")
 NOW = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 FIELDS = ["source", "platform", "model_key", "model_name", "author",
@@ -227,14 +228,7 @@ def main():
                 "pct_change": "", })   # delisted
 
     hfields = ["observed_at"] + KEY + ["model_name", "old_usd_per_1m", "new_usd_per_1m", "pct_change"]
-    new_file = not os.path.exists(HISTORY)
-    os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
-    with open(HISTORY, "a", newline="") as f:
-        w = csv.DictWriter(f, hfields)
-        if new_file:
-            w.writeheader()
-        for c in changes:
-            w.writerow(c)
+    history.append(NOW, hfields, changes)
     with open(META, "w") as f:
         json.dump({"collected_at": NOW,
                    "changes_this_run": len([c for c in changes if c["old_usd_per_1m"] != ""]),
