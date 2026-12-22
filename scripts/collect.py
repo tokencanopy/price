@@ -11,19 +11,25 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = os.path.join(ROOT, "data", "raw")
 UA = {"User-Agent": "llm-price-index/0.1 (+https://github.com/llm-price-index)"}
 NOW = datetime.now(timezone.utc).replace(microsecond=0).isoformat()
+MAX_AZURE_PAGES = 200
 
 
-def get(url, timeout=30, tries=3):
+def get(url, timeout=30, tries=3, max_wait=60):
     for attempt in range(tries):
+        wait = 2 * (attempt + 1)
         try:
             r = requests.get(url, headers=UA, timeout=timeout)
+            if r.status_code == 429:
+                # Rate limited: honour Retry-After, else back off exponentially.
+                ra = r.headers.get("Retry-After", "")
+                wait = min(int(ra) if ra.isdigit() else 5 * 2 ** attempt, max_wait)
             r.raise_for_status()
             return r.json()
         except Exception as e:
             if attempt == tries - 1:
                 print(f"    FAIL {url}: {e}", file=sys.stderr)
                 return None
-            time.sleep(2 * (attempt + 1))
+            time.sleep(wait)
 
 
 # Rolling-window telemetry (uptime_last_30m, latency_last_30m, ...). It moves
@@ -126,16 +132,26 @@ def collect_azure():
     flt = urllib.parse.quote("serviceFamily eq 'AI + Machine Learning'")
     url = f"https://prices.azure.com/api/retail/prices?$filter={flt}"
     items, pages = [], 0
-    while url and pages < 60:                    # ~6k meters is plenty
-        page = get(url)
+    # ~71 pages of 1000 as of 2026-12. The cap only stops a runaway loop; hitting
+    # it means the catalogue outgrew it, which is reported as incomplete below.
+    while url and pages < MAX_AZURE_PAGES:
+        page = get(url, tries=6)
         if not page:
             break
         items.extend(page.get("Items", []))
         url = page.get("NextPageLink")
         pages += 1
-    if items:
-        write("azure/retail_prices.json", {"items": items})
+        time.sleep(0.5)                          # stay under the API's rate limit
     print(f"    {len(items)} meters over {pages} pages")
+    if url or not items:
+        # A partial catalogue must never replace the archived one: normalize
+        # would log every missing meter as delisted, then log it again as a
+        # first observation on the next complete run. That churn was ~94% of
+        # the change log. Keep the last complete payload instead.
+        print(f"[azure] ERROR incomplete fetch ({pages} pages, stopped before {url}); "
+              "keeping the previous retail_prices.json", file=sys.stderr)
+        return 0
+    write("azure/retail_prices.json", {"items": items})
     return len(items)
 
 

@@ -2,11 +2,11 @@
 import csv, json, os
 from collections import defaultdict
 from datetime import datetime, timezone
+import history
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURRENT = os.path.join(ROOT, "data", "current", "prices.csv")
 META = os.path.join(ROOT, "data", "current", "meta.json")
-HISTORY = os.path.join(ROOT, "data", "history", "price_changes.csv")
 PROVIDERS = os.path.join(ROOT, "data", "current", "providers.csv")
 README = os.path.join(ROOT, "README.md")
 
@@ -39,7 +39,7 @@ def link(platform, urls):
 def main():
     rows = read(CURRENT)
     urls = {r["platform"]: r["url"] for r in read(PROVIDERS) if r.get("url")}
-    hist = read(HISTORY)
+    hist = list(history.rows())
     for r in rows:
         r["usd_per_1m"] = float(r["usd_per_1m"])
 

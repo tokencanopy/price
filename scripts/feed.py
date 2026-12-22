@@ -7,12 +7,12 @@ observations are excluded, or day one would emit 13,000 entries.
 The feed-level <updated> is the newest change, never now(), so a run where
 nothing moved regenerates a byte-identical file.
 """
-import csv, hashlib, os
+import hashlib, os
 from collections import defaultdict
 from xml.sax.saxutils import escape
+import history
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-HISTORY = os.path.join(ROOT, "data", "history", "price_changes.csv")
 OUT = os.path.join(ROOT, "feed.xml")
 
 SITE = "https://tokencanopy.github.io/price"
@@ -47,12 +47,9 @@ def entry_id(*parts):
 
 
 def main():
-    rows = []
-    if os.path.exists(HISTORY):
-        with open(HISTORY) as f:
-            rows = [r for r in csv.DictReader(f)
-                    if r.get("old_usd_per_1m") and r.get("new_usd_per_1m")
-                    and r.get("pct_change")]
+    rows = [r for r in history.rows()
+            if r.get("old_usd_per_1m") and r.get("new_usd_per_1m")
+            and r.get("pct_change")]
 
     by_run = defaultdict(list)
     for r in rows:

@@ -103,7 +103,7 @@ starts writing it down. So: every 6 hours, fetch, diff, commit.
 | File | What |
 |---|---|
 | `data/current/prices.csv` | Today's normalized snapshot, long format, one row per price |
-| `data/history/price_changes.csv` | **Append-only change log** — a row only when a price actually moves |
+| `data/history/price_changes/YYYY-MM.csv` | **Append-only change log**, one file per UTC month — a row only when a price actually moves. Concatenate the files in name order for the full log |
 | `data/current/providers.csv` | Platform → verified homepage, status page, HQ |
 | `data/raw/` | Verbatim provider payloads, so any parsing error can be re-run against the original |
 

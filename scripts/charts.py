@@ -11,10 +11,10 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
+import history
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CURRENT = os.path.join(ROOT, "data", "current", "prices.csv")
-HISTORY = os.path.join(ROOT, "data", "history", "price_changes.csv")
 OUT = os.path.join(ROOT, "charts")
 
 THEMES = {
@@ -194,11 +194,7 @@ def chart_cheapest(rows, mode):
 def chart_history(mode):
     """Price over time. Deliberately renders nothing until real history exists -
     a single observation is not a trend and must not be drawn as one."""
-    if not os.path.exists(HISTORY):
-        return None
-    with open(HISTORY) as f:
-        rows = list(csv.DictReader(f))
-    dates = {r["observed_at"][:10] for r in rows}
+    dates = {r["observed_at"][:10] for r in history.rows()}
     if len(dates) < 2:
         print(f"  history: {len(dates)} date(s) collected - trend chart skipped until >= 2")
         return None
