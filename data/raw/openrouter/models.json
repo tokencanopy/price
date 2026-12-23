@@ -498,9 +498,9 @@
    "name": "Amazon Ergo (batch)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000001357",
+    "completion": "0.000001466",
     "input_cache_read": "0.000000015",
-    "prompt": "0.000000448"
+    "prompt": "0.000000485"
    },
    "reasoning": {
     "default_enabled": true,
@@ -9687,9 +9687,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000015082",
+    "completion": "0.0000015652",
     "input_cache_read": "0.0000002",
-    "prompt": "0.000000888188"
+    "prompt": "0.00000078599"
    },
    "reasoning": {
     "default_effort": "high",
@@ -9704,7 +9704,6 @@
     "frequency_penalty",
     "include_reasoning",
     "logit_bias",
-    "logprobs",
     "max_completion_tokens",
     "max_tokens",
     "min_p",
@@ -9721,7 +9720,6 @@
     "tool_choice",
     "tools",
     "top_k",
-    "top_logprobs",
     "top_p"
    ],
    "supported_voices": null,
@@ -10599,9 +10597,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000013",
-    "input_cache_read": "0.0000000006",
-    "prompt": "0.000000019"
+    "completion": "0.0000001",
+    "input_cache_read": "0.000000018",
+    "prompt": "0.00000002"
    },
    "reasoning": {
     "default_effort": "high",
@@ -10643,7 +10641,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 4096
+    "max_completion_tokens": 943718
    }
   },
   {
@@ -10754,9 +10752,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000000098",
+    "completion": "0.000000088",
     "input_cache_read": "0.000000001",
-    "prompt": "0.000000026"
+    "prompt": "0.000000024"
    },
    "reasoning": {
     "default_effort": "high",
@@ -19361,8 +19359,8 @@
    "name": "MagicPath: Juice 1",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000176",
-    "prompt": "0.0000032"
+    "completion": "0.000022",
+    "prompt": "0.000004"
    },
    "supported_parameters": [],
    "supported_voices": null,
@@ -22691,8 +22689,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "completion": "0.0000003",
@@ -22709,7 +22707,7 @@
       "utc_start": 100
      }
     ],
-    "prompt": "0.00000015"
+    "prompt": "0.000000075"
    },
    "reasoning": {
     "default_effort": "max",
@@ -45765,6 +45763,55 @@
     ],
     "tokenizer": "Other"
    },
+   "canonical_slug": "scaledown/toolcall-fast-20261215",
+   "context_length": 100000,
+   "created": 1797356898,
+   "default_parameters": {},
+   "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "expiration_date": null,
+   "hugging_face_id": null,
+   "id": "scaledown/toolcall-fast",
+   "is_open_weight": false,
+   "knowledge_cutoff": null,
+   "links": {
+    "details": "/api/v1/models/scaledown/toolcall-fast-20261215/endpoints"
+   },
+   "name": "ScaleDown: Toolcall Fast",
+   "per_request_limits": null,
+   "pricing": {
+    "completion": "0",
+    "prompt": "0.00000004"
+   },
+   "supported_parameters": [
+    "max_tokens",
+    "tool_choice",
+    "tools"
+   ],
+   "supported_voices": null,
+   "top_provider": {
+    "context_length": 100000,
+    "is_moderated": false,
+    "max_completion_tokens": 90000
+   }
+  },
+  {
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "instruct_type": null,
+    "modality": "text->text",
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other"
+   },
    "canonical_slug": "scaledown/toolcall-20261201",
    "context_length": 1000000,
    "created": 1796133865,
@@ -51636,9 +51683,9 @@
    "name": "Z.ai: GLM 5.1",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000003036",
-    "input_cache_read": "0.0000001794",
-    "prompt": "0.000000966"
+    "completion": "0.000004",
+    "input_cache_read": "0.0000002",
+    "prompt": "0.00000125"
    },
    "reasoning": {
     "default_enabled": true,
@@ -51665,9 +51712,9 @@
    ],
    "supported_voices": null,
    "top_provider": {
-    "context_length": 200000,
+    "context_length": 202752,
     "is_moderated": false,
-    "max_completion_tokens": 128000
+    "max_completion_tokens": 65535
    }
   },
   {
@@ -52498,7 +52545,6 @@
     "include_reasoning",
     "logit_bias",
     "logprobs",
-    "max_completion_tokens",
     "max_tokens",
     "min_p",
     "parallel_tool_calls",
@@ -53399,7 +53445,7 @@
     "/api/v1/messages",
     "/api/v1/responses"
    ],
-   "expiration_date": "2027-01-07",
+   "expiration_date": null,
    "hugging_face_id": "zai-org/GLM-5.3",
    "id": "z-ai/glm-5.3:free",
    "is_open_weight": true,
@@ -54413,9 +54459,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000013",
-    "input_cache_read": "0.0000000006",
-    "prompt": "0.000000019"
+    "completion": "0.0000001",
+    "input_cache_read": "0.000000018",
+    "prompt": "0.00000002"
    },
    "reasoning": {
     "default_effort": "high",
@@ -54457,7 +54503,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 4096
+    "max_completion_tokens": 943718
    }
   },
   {
@@ -56282,7 +56328,6 @@
     "include_reasoning",
     "logit_bias",
     "logprobs",
-    "max_completion_tokens",
     "max_tokens",
     "min_p",
     "parallel_tool_calls",
@@ -56511,7 +56556,7 @@
     "/api/v1/messages",
     "/api/v1/responses"
    ],
-   "expiration_date": "2027-01-07",
+   "expiration_date": null,
    "hugging_face_id": null,
    "id": "~z-ai/glm-latest:free",
    "is_open_weight": false,
@@ -56639,5 +56684,5 @@
  "links": {
   "next": null
  },
- "total_count": 488
+ "total_count": 489
 }
