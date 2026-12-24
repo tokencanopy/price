@@ -9759,9 +9759,9 @@
    "name": "DeepSeek: DeepSeek V4 Pro 0423",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000015016",
+    "completion": "0.0000015146",
     "input_cache_read": "0.0000002",
-    "prompt": "0.00000089"
+    "prompt": "0.00000087894"
    },
    "reasoning": {
     "default_effort": "high",
@@ -10678,9 +10678,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000001",
-    "input_cache_read": "0.000000018",
-    "prompt": "0.00000002"
+    "completion": "0.00000012",
+    "input_cache_read": "0.00000001",
+    "prompt": "0.000000012"
    },
    "reasoning": {
     "default_effort": "high",
@@ -10722,7 +10722,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 262144
    }
   },
   {
@@ -10833,9 +10833,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000000123",
+    "completion": "0.00000015",
     "input_cache_read": "0.000000001",
-    "prompt": "0.000000032"
+    "prompt": "0.000000025"
    },
    "reasoning": {
     "default_effort": "high",
@@ -22806,8 +22806,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "completion": "0.0000003",
@@ -22824,7 +22824,7 @@
       "utc_start": 100
      }
     ],
-    "prompt": "0.00000015"
+    "prompt": "0.000000075"
    },
    "reasoning": {
     "default_effort": "max",
@@ -23184,9 +23184,9 @@
    ],
    "supported_voices": null,
    "top_provider": {
-    "context_length": 1048576,
+    "context_length": 1000000,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 524288
    }
   },
   {
@@ -27316,9 +27316,9 @@
    "name": "MoonshotAI: Kimi K3 (TEE)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000095",
-    "input_cache_read": "0.000000140045",
-    "prompt": "0.00000185"
+    "completion": "0.000012",
+    "input_cache_read": "0.00000017411",
+    "prompt": "0.0000023"
    },
    "reasoning": {
     "default_effort": "max",
@@ -47795,110 +47795,6 @@
    },
    "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
    "endpoints": [
-    "/api/v1/chat/completions",
-    "/api/v1/completions",
-    "/api/v1/messages",
-    "/api/v1/responses"
-   ],
-   "expiration_date": "2026-12-24",
-   "hugging_face_id": "thinkingmachines/Inkling-Small",
-   "id": "thinkingmachines/inkling-small",
-   "is_open_weight": true,
-   "knowledge_cutoff": null,
-   "links": {
-    "details": "/api/v1/models/thinkingmachines/inkling-small-20260730/endpoints"
-   },
-   "name": "Thinking Machines: Inkling Small",
-   "per_request_limits": null,
-   "pricing": {
-    "completion": "0.0000012",
-    "input_cache_read": "0.0000001",
-    "prompt": "0.00000045"
-   },
-   "reasoning": {
-    "default_effort": "high",
-    "default_enabled": true,
-    "mandatory": false,
-    "supported_efforts": [
-     "high",
-     "low",
-     "max",
-     "medium",
-     "minimal",
-     "none"
-    ]
-   },
-   "supported_parameters": [
-    "frequency_penalty",
-    "include_reasoning",
-    "logit_bias",
-    "max_tokens",
-    "min_p",
-    "presence_penalty",
-    "reasoning",
-    "reasoning_effort",
-    "repetition_penalty",
-    "seed",
-    "stop",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_k",
-    "top_p"
-   ],
-   "supported_voices": null,
-   "top_provider": {
-    "context_length": 524288,
-    "is_moderated": false,
-    "max_completion_tokens": 262144
-   }
-  },
-  {
-   "architecture": {
-    "input_modalities": [
-     "audio",
-     "image",
-     "text"
-    ],
-    "instruct_type": null,
-    "modality": "text+image+audio->text",
-    "output_modalities": [
-     "text"
-    ],
-    "tokenizer": "Other"
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "agentic_index": null,
-     "coding_agent_index": null,
-     "coding_index": null,
-     "cyber_index": null,
-     "decision_index": null,
-     "economics_index": null,
-     "engineering_index": null,
-     "finance_and_accounting_index": null,
-     "healthcare_and_medical_index": null,
-     "intelligence_index": null,
-     "legal_index": null,
-     "multilingual_index": null,
-     "openness_index": 33,
-     "strategy_and_ops_index": null
-    },
-    "design_arena": []
-   },
-   "canonical_slug": "thinkingmachines/inkling-small-20260730",
-   "context_length": 524288,
-   "created": 1785443117,
-   "default_parameters": {
-    "frequency_penalty": null,
-    "presence_penalty": null,
-    "repetition_penalty": null,
-    "temperature": null,
-    "top_k": null,
-    "top_p": null
-   },
-   "description": "Inkling Small is an open-weight multimodal mixture-of-experts model from Thinking Machines Lab, with 12B active parameters out of 276B total. It is positioned as the smaller, more efficient member of...",
-   "endpoints": [
     "/api/v1/batches"
    ],
    "expiration_date": null,
@@ -50683,7 +50579,6 @@
     "frequency_penalty",
     "include_reasoning",
     "logit_bias",
-    "logprobs",
     "max_tokens",
     "min_p",
     "presence_penalty",
@@ -50697,7 +50592,6 @@
     "tool_choice",
     "tools",
     "top_k",
-    "top_logprobs",
     "top_p"
    ],
    "supported_voices": null,
@@ -54664,9 +54558,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000001",
-    "input_cache_read": "0.000000018",
-    "prompt": "0.00000002"
+    "completion": "0.00000012",
+    "input_cache_read": "0.00000001",
+    "prompt": "0.000000012"
    },
    "reasoning": {
     "default_effort": "high",
@@ -54708,7 +54602,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 262144
    }
   },
   {
@@ -55619,9 +55513,9 @@
    "name": "MoonshotAI: Kimi Latest (TEE)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000095",
-    "input_cache_read": "0.000000140045",
-    "prompt": "0.00000185"
+    "completion": "0.000012",
+    "input_cache_read": "0.00000017411",
+    "prompt": "0.0000023"
    },
    "reasoning": {
     "default_effort": "max",
@@ -56891,5 +56785,5 @@
  "links": {
   "next": null
  },
- "total_count": 490
+ "total_count": 489
 }
