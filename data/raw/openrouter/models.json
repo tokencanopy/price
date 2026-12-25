@@ -9954,9 +9954,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000059",
-    "input_cache_read": "0.000000002",
-    "prompt": "0.00000013"
+    "completion": "0.00000024",
+    "input_cache_read": "0.000000018",
+    "prompt": "0.00000005"
    },
    "reasoning": {
     "default_effort": "high",
@@ -10117,9 +10117,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000000294",
-    "input_cache_read": "0.0000000029",
-    "prompt": "0.000000098"
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000111",
+    "prompt": "0.00000004"
    },
    "reasoning": {
     "default_effort": "high",
@@ -10161,7 +10161,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 393216
+    "max_completion_tokens": 943718
    }
   },
   {
@@ -10603,9 +10603,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000021",
-    "input_cache_read": "0.000000006",
-    "prompt": "0.000000013"
+    "completion": "0.0000001",
+    "input_cache_read": "0.000000018",
+    "prompt": "0.00000002"
    },
    "reasoning": {
     "default_effort": "high",
@@ -10647,7 +10647,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 262144
+    "max_completion_tokens": 943718
    }
   },
   {
@@ -21885,9 +21885,9 @@
    ],
    "supported_voices": null,
    "top_provider": {
-    "context_length": 1048576,
+    "context_length": 1000000,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 262144
    }
   },
   {
@@ -22748,8 +22748,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "completion": "0.0000003",
@@ -22766,7 +22766,7 @@
       "utc_start": 100
      }
     ],
-    "prompt": "0.00000015"
+    "prompt": "0.000000075"
    },
    "reasoning": {
     "default_effort": "max",
@@ -26805,6 +26805,84 @@
     "tool_choice",
     "tools",
     "top_logprobs"
+   ],
+   "supported_voices": null,
+   "top_provider": {
+    "context_length": 1048576,
+    "is_moderated": false,
+    "max_completion_tokens": 943718
+   }
+  },
+  {
+   "architecture": {
+    "input_modalities": [
+     "image",
+     "text",
+     "video"
+    ],
+    "instruct_type": null,
+    "modality": "text+image+video->text",
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other"
+   },
+   "canonical_slug": "moonshotai/kimi-k3.2-flash-20261221",
+   "context_length": 1048576,
+   "created": 1798207066,
+   "default_parameters": {
+    "top_p": 0.95
+   },
+   "description": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family. It is suited for high-volume and latency-sensitive work...",
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "expiration_date": null,
+   "hugging_face_id": null,
+   "id": "moonshotai/kimi-k3.2-flash",
+   "is_open_weight": false,
+   "knowledge_cutoff": null,
+   "links": {
+    "details": "/api/v1/models/moonshotai/kimi-k3.2-flash-20261221/endpoints"
+   },
+   "name": "MoonshotAI: Kimi K3.2 Flash",
+   "per_request_limits": null,
+   "pricing": {
+    "completion": "0.0000012",
+    "input_cache_read": "0.000000006",
+    "prompt": "0.0000003"
+   },
+   "reasoning": {
+    "default_effort": "max",
+    "default_enabled": true,
+    "mandatory": true,
+    "supported_efforts": [
+     "high",
+     "low",
+     "max",
+     "medium",
+     "xhigh"
+    ]
+   },
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_logprobs",
+    "top_p"
    ],
    "supported_voices": null,
    "top_provider": {
@@ -42304,10 +42382,12 @@
    "per_request_limits": null,
    "pricing": {
     "completion": "0.0000018",
+    "input_cache_read": "0.00000003",
     "input_cache_write": "0.000000375",
     "overrides": [
      {
       "completion": "0.00000225",
+      "input_cache_read": "0.0000000375",
       "input_cache_write": "0.00000046875",
       "min_prompt_tokens": 256000,
       "prompt": "0.000000375"
@@ -42670,10 +42750,12 @@
    "per_request_limits": null,
    "pricing": {
     "completion": "0.000001125",
+    "input_cache_read": "0.00000001875",
     "input_cache_write": "0.000000234375",
     "overrides": [
      {
       "completion": "0.000003",
+      "input_cache_read": "0.000000075",
       "input_cache_write": "0.0000009375",
       "min_prompt_tokens": 256000,
       "prompt": "0.00000075"
@@ -42841,10 +42923,12 @@
    "per_request_limits": null,
    "pricing": {
     "completion": "0.00000195",
+    "input_cache_read": "0.0000000325",
     "input_cache_write": "0.00000040625",
     "overrides": [
      {
       "completion": "0.0000039",
+      "input_cache_read": "0.00000013",
       "input_cache_write": "0.000001625",
       "min_prompt_tokens": 256000,
       "prompt": "0.0000013"
@@ -42950,6 +43034,7 @@
     "supports_max_tokens": true
    },
    "supported_parameters": [
+    "frequency_penalty",
     "include_reasoning",
     "logprobs",
     "max_tokens",
@@ -42957,9 +43042,11 @@
     "reasoning",
     "response_format",
     "seed",
+    "stop",
     "temperature",
     "tool_choice",
     "tools",
+    "top_k",
     "top_logprobs",
     "top_p"
    ],
@@ -42967,7 +43054,7 @@
    "top_provider": {
     "context_length": 1000000,
     "is_moderated": false,
-    "max_completion_tokens": 65536
+    "max_completion_tokens": 131072
    }
   },
   {
@@ -54527,9 +54614,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000021",
-    "input_cache_read": "0.000000006",
-    "prompt": "0.000000013"
+    "completion": "0.0000001",
+    "input_cache_read": "0.000000018",
+    "prompt": "0.00000002"
    },
    "reasoning": {
     "default_effort": "high",
@@ -54571,7 +54658,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 262144
+    "max_completion_tokens": 943718
    }
   },
   {
@@ -56672,5 +56759,5 @@
  "links": {
   "next": null
  },
- "total_count": 489
+ "total_count": 490
 }
