@@ -7813,56 +7813,6 @@
      "max_prompt_tokens": null,
      "model_id": "deepseek/deepseek-v4-flash",
      "model_name": "DeepSeek: DeepSeek V4 Flash 0423",
-     "name": "Ornn | deepseek/deepseek-v4-flash-20260423",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.00000015",
-      "discount": 0,
-      "input_cache_read": "0.000000015",
-      "prompt": "0.000000075"
-     },
-     "provider_name": "Ornn",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "frequency_penalty",
-      "include_reasoning",
-      "logit_bias",
-      "logprobs",
-      "max_tokens",
-      "min_p",
-      "reasoning",
-      "reasoning_effort",
-      "repetition_penalty",
-      "response_format",
-      "stop",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_k",
-      "top_logprobs",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "ornn"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 943718,
-     "max_prompt_tokens": null,
-     "model_id": "deepseek/deepseek-v4-flash",
-     "model_name": "DeepSeek: DeepSeek V4 Flash 0423",
      "name": "Parasail | deepseek/deepseek-v4-flash-20260423",
      "native_tools": {},
      "pricing": {
@@ -9609,48 +9559,6 @@
     },
     {
      "context_length": 1048576,
-     "max_completion_tokens": 943718,
-     "max_prompt_tokens": null,
-     "model_id": "deepseek/deepseek-v4-pro",
-     "model_name": "DeepSeek: DeepSeek V4 Pro 0423",
-     "name": "Ornn | deepseek/deepseek-v4-pro-20260423",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.0000017",
-      "discount": 0,
-      "input_cache_read": "0.00000009",
-      "prompt": "0.0000009"
-     },
-     "provider_name": "Ornn",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "logprobs",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "structured_outputs",
-      "tool_choice",
-      "tools",
-      "top_logprobs"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "ornn"
-    },
-    {
-     "context_length": 1048576,
      "max_completion_tokens": 393216,
      "max_prompt_tokens": null,
      "model_id": "deepseek/deepseek-v4-pro",
@@ -10524,48 +10432,6 @@
      },
      "supports_voice_cloning": false,
      "tag": "inworld/us"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 943718,
-     "max_prompt_tokens": null,
-     "model_id": "deepseek/deepseek-v4-pro-0813",
-     "model_name": "DeepSeek: DeepSeek V4 Pro 0813",
-     "name": "Ornn | deepseek/deepseek-v4-pro-20260813",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.0000024",
-      "discount": 0,
-      "input_cache_read": "0.000000045",
-      "prompt": "0.0000008"
-     },
-     "provider_name": "Ornn",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "logprobs",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "structured_outputs",
-      "tool_choice",
-      "tools",
-      "top_logprobs"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "ornn"
     },
     {
      "context_length": 1048576,
@@ -11905,48 +11771,6 @@
      "max_prompt_tokens": null,
      "model_id": "deepseek/deepseek-v4.1-flash",
      "model_name": "DeepSeek: DeepSeek V4.1 Flash",
-     "name": "Ornn | deepseek/deepseek-v4.1-flash-20260910",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.00000042",
-      "discount": 0,
-      "input_cache_read": "0.000000005",
-      "prompt": "0.0000001"
-     },
-     "provider_name": "Ornn",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "logprobs",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "structured_outputs",
-      "tool_choice",
-      "tools",
-      "top_logprobs"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "ornn"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 943718,
-     "max_prompt_tokens": null,
-     "model_id": "deepseek/deepseek-v4.1-flash",
-     "model_name": "DeepSeek: DeepSeek V4.1 Flash",
      "name": "Parasail | deepseek/deepseek-v4.1-flash-20260910",
      "native_tools": {},
      "pricing": {
@@ -12829,10 +12653,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000024",
+      "completion": "0.00000312",
       "discount": 0,
-      "input_cache_read": "0.000000014",
-      "prompt": "0.0000006"
+      "input_cache_read": "0.0000000182",
+      "prompt": "0.00000078"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -14359,48 +14183,6 @@
      "max_prompt_tokens": null,
      "model_id": "deepseek/deepseek-v4.1-flash-1017",
      "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-     "name": "Ornn | deepseek/deepseek-v4.1-flash-20261017",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.00000028",
-      "discount": 0,
-      "input_cache_read": "0.000000003",
-      "prompt": "0.00000005"
-     },
-     "provider_name": "Ornn",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "logprobs",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "structured_outputs",
-      "tool_choice",
-      "tools",
-      "top_logprobs"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "ornn"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 943718,
-     "max_prompt_tokens": null,
-     "model_id": "deepseek/deepseek-v4.1-flash-1017",
-     "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
      "name": "Parasail | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
@@ -15746,10 +15528,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000013",
+      "completion": "0.00000077",
       "discount": 0,
-      "input_cache_read": "0.0000000065",
-      "prompt": "0.000000325"
+      "input_cache_read": "0.0000000039",
+      "prompt": "0.0000001925"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -15789,10 +15571,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000013",
+      "completion": "0.00000077",
       "discount": 0,
-      "input_cache_read": "0.0000000065",
-      "prompt": "0.000000325"
+      "input_cache_read": "0.0000000039",
+      "prompt": "0.0000001925"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -17878,48 +17660,6 @@
      },
      "supports_voice_cloning": false,
      "tag": "nex-agi"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 262144,
-     "max_prompt_tokens": null,
-     "model_id": "deepseek/deepseek-v4.1-flash-1214",
-     "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-     "name": "Ornn | deepseek/deepseek-v4.1-flash-20261214",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.00000022",
-      "discount": 0,
-      "input_cache_read": "0.000000006",
-      "prompt": "0.00000002"
-     },
-     "provider_name": "Ornn",
-     "quantization": "fp8",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "logprobs",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "structured_outputs",
-      "tool_choice",
-      "tools",
-      "top_logprobs"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "ornn/fp8"
     },
     {
      "context_length": 1048576,
@@ -29561,10 +29301,10 @@
      "name": "Io Net | meta/muse-glimmer-1.5-20261218",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000011",
+      "completion": "0.0000012",
       "discount": 0,
-      "input_cache_read": "0.000000035",
-      "prompt": "0.00000025"
+      "input_cache_read": "0.000000039",
+      "prompt": "0.00000029"
      },
      "provider_name": "Io Net",
      "quantization": "fp4",
@@ -36916,8 +36656,8 @@
      "pricing": {
       "completion": "0.000007",
       "discount": 0,
-      "input_cache_read": "0.00000017",
-      "prompt": "0.0000017"
+      "input_cache_read": "0.000000165",
+      "prompt": "0.00000165"
      },
      "provider_name": "Io Net",
      "quantization": "fp4",
@@ -37829,6 +37569,46 @@
      },
      "supports_voice_cloning": false,
      "tag": "sail-research/fp4"
+    },
+    {
+     "context_length": 1048576,
+     "max_completion_tokens": 943718,
+     "max_prompt_tokens": null,
+     "model_id": "moonshotai/kimi-k3.1-pro",
+     "model_name": "MoonshotAI: Kimi K3.1 Pro",
+     "name": "Tenstorrent | moonshotai/kimi-k3.1-pro-20261023",
+     "native_tools": {},
+     "pricing": {
+      "completion": "0.00001",
+      "discount": 0,
+      "input_cache_read": "0.0000002",
+      "prompt": "0.000002"
+     },
+     "provider_name": "Tenstorrent",
+     "quantization": "fp8",
+     "service_tier": null,
+     "supported_parameters": [
+      "include_reasoning",
+      "max_tokens",
+      "reasoning",
+      "reasoning_effort",
+      "response_format",
+      "structured_outputs",
+      "tool_choice",
+      "tools"
+     ],
+     "supports_diarization": false,
+     "supports_image_reference": false,
+     "supports_implicit_caching": true,
+     "supports_multiple_audio_references": false,
+     "supports_tool_choice": {
+      "auto": true,
+      "function": false,
+      "none": true,
+      "required": false
+     },
+     "supports_voice_cloning": false,
+     "tag": "tenstorrent/fp8"
     },
     {
      "context_length": 1048576,
@@ -59249,48 +59029,6 @@
      "tag": "nextbit/fp4"
     },
     {
-     "context_length": 1000000,
-     "max_completion_tokens": 900000,
-     "max_prompt_tokens": null,
-     "model_id": "qwen/qwen4-35b-a3b",
-     "model_name": "Qwen: Qwen4 35B A3B",
-     "name": "Ornn | qwen/qwen4-35b-a3b-20261203",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.00000019",
-      "discount": 0,
-      "input_cache_read": "0.0000000025",
-      "prompt": "0.00000003"
-     },
-     "provider_name": "Ornn",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "logprobs",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "structured_outputs",
-      "tool_choice",
-      "tools",
-      "top_logprobs"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": false
-     },
-     "supports_voice_cloning": false,
-     "tag": "ornn"
-    },
-    {
      "context_length": 1048576,
      "max_completion_tokens": 943718,
      "max_prompt_tokens": null,
@@ -62310,54 +62048,6 @@
      },
      "supports_voice_cloning": false,
      "tag": "inferact-vllm/openrouter"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 943718,
-     "max_prompt_tokens": null,
-     "model_id": "thinkingmachines/inkling-2-mini",
-     "model_name": "Thinking Machines: Inkling 2 Mini",
-     "name": "Inworld | thinkingmachines/inkling-2-mini-20261120",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.0000003",
-      "discount": 0,
-      "input_cache_read": "0.000000015",
-      "prompt": "0.000000075"
-     },
-     "provider_name": "Inworld",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "frequency_penalty",
-      "include_reasoning",
-      "max_tokens",
-      "min_p",
-      "presence_penalty",
-      "reasoning",
-      "reasoning_effort",
-      "repetition_penalty",
-      "response_format",
-      "stop",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_k",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "inworld/us"
     },
     {
      "context_length": 262144,
@@ -67411,56 +67101,6 @@
      "max_prompt_tokens": null,
      "model_id": "z-ai/glm-5.2",
      "model_name": "Z.ai: GLM 5.2",
-     "name": "Ornn | z-ai/glm-5.2-20260616",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.0000018",
-      "discount": 0,
-      "input_cache_read": "0.0000001",
-      "prompt": "0.00000055"
-     },
-     "provider_name": "Ornn",
-     "quantization": "fp8",
-     "service_tier": null,
-     "supported_parameters": [
-      "frequency_penalty",
-      "include_reasoning",
-      "logit_bias",
-      "logprobs",
-      "max_tokens",
-      "presence_penalty",
-      "reasoning",
-      "reasoning_effort",
-      "repetition_penalty",
-      "response_format",
-      "stop",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_k",
-      "top_logprobs",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "ornn/fp8"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 943718,
-     "max_prompt_tokens": null,
-     "model_id": "z-ai/glm-5.2",
-     "model_name": "Z.ai: GLM 5.2",
      "name": "Parasail | z-ai/glm-5.2-20260616",
      "native_tools": {},
      "pricing": {
@@ -69003,7 +68643,7 @@
      "name": "Inceptron | z-ai/glm-5.3-20260816",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000002",
+      "completion": "0.00000275",
       "discount": 0,
       "input_cache_read": "0.00000014",
       "prompt": "0.0000006"
@@ -69386,48 +69026,6 @@
      },
      "supports_voice_cloning": false,
      "tag": "modelrun/fp4"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 943718,
-     "max_prompt_tokens": null,
-     "model_id": "z-ai/glm-5.3",
-     "model_name": "Z.ai: GLM 5.3",
-     "name": "Ornn | z-ai/glm-5.3-20260816",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.0000014",
-      "discount": 0,
-      "input_cache_read": "0.00000005",
-      "prompt": "0.00000032"
-     },
-     "provider_name": "Ornn",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "logprobs",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "structured_outputs",
-      "tool_choice",
-      "tools",
-      "top_logprobs"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "ornn"
     },
     {
      "context_length": 1048576,
@@ -69871,49 +69469,6 @@
      "tag": "siliconflow/fp8"
     },
     {
-     "context_length": 1044480,
-     "max_completion_tokens": 131072,
-     "max_prompt_tokens": null,
-     "model_id": "z-ai/glm-5.3",
-     "model_name": "Z.ai: GLM 5.3",
-     "name": "Tenstorrent | z-ai/glm-5.3-20260816",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.0000008",
-      "discount": 0,
-      "input_cache_read": "0.00000003",
-      "prompt": "0.0000004"
-     },
-     "provider_name": "Tenstorrent",
-     "quantization": "fp8",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "seed",
-      "stop",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_k",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": false,
-      "none": true,
-      "required": false
-     },
-     "supports_voice_cloning": false,
-     "tag": "tenstorrent/fp8"
-    },
-    {
      "context_length": 1048575,
      "max_completion_tokens": 943717,
      "max_prompt_tokens": null,
@@ -70245,10 +69800,10 @@
      "name": "BaseTen | z-ai/glm-5.3-flash-20260826",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000065",
+      "completion": "0.000000385",
       "discount": 0,
-      "input_cache_read": "0.000000039",
-      "prompt": "0.000000195"
+      "input_cache_read": "0.0000000231",
+      "prompt": "0.0000001155"
      },
      "provider_name": "BaseTen",
      "quantization": "fp8",
@@ -73741,7 +73296,7 @@
      "tag": "thinkingmachines/fp4"
     },
     {
-     "context_length": 450000,
+     "context_length": 1048576,
      "max_completion_tokens": 262144,
      "max_prompt_tokens": null,
      "model_id": "z-ai/glm-5.4",
@@ -73793,7 +73348,7 @@
      "tag": "wafer/us"
     },
     {
-     "context_length": 450000,
+     "context_length": 1048576,
      "max_completion_tokens": 262144,
      "max_prompt_tokens": null,
      "model_id": "z-ai/glm-5.4",
