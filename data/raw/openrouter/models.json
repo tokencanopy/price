@@ -498,9 +498,9 @@
    "name": "Amazon Ergo (batch)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000001466",
+    "completion": "0.000001286",
     "input_cache_read": "0.000000015",
-    "prompt": "0.000000485"
+    "prompt": "0.0000005"
    },
    "reasoning": {
     "default_enabled": true,
@@ -22797,8 +22797,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "completion": "0.0000003",
@@ -22815,7 +22815,7 @@
       "utc_start": 100
      }
     ],
-    "prompt": "0.00000015"
+    "prompt": "0.000000075"
    },
    "reasoning": {
     "default_effort": "max",
@@ -24755,6 +24755,70 @@
     "context_length": 131072,
     "is_moderated": false,
     "max_completion_tokens": 16384
+   }
+  },
+  {
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "instruct_type": null,
+    "modality": "text->text",
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Mistral"
+   },
+   "canonical_slug": "mistralai/mistral-nemo",
+   "context_length": 131072,
+   "created": 1721347200,
+   "default_parameters": {
+    "temperature": 0.3
+   },
+   "description": "A 12B parameter model with a 128k token context length built by Mistral in collaboration with NVIDIA. The model is multilingual, supporting English, French, German, Spanish, Italian, Portuguese, Chinese, Japanese,...",
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "expiration_date": null,
+   "hugging_face_id": "mistralai/Mistral-Nemo-Instruct-2407",
+   "id": "mistralai/mistral-nemo:tee",
+   "is_open_weight": true,
+   "knowledge_cutoff": "2024-04-30",
+   "links": {
+    "details": "/api/v1/models/mistralai/mistral-nemo/endpoints"
+   },
+   "name": "Mistral: Mistral Nemo (TEE)",
+   "per_request_limits": null,
+   "pricing": {
+    "completion": "0.00000003",
+    "input_cache_read": "0.000000015",
+    "prompt": "0.00000003"
+   },
+   "supported_parameters": [
+    "frequency_penalty",
+    "logprobs",
+    "max_tokens",
+    "presence_penalty",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "supported_voices": null,
+   "top_provider": {
+    "context_length": 131072,
+    "is_moderated": false,
+    "max_completion_tokens": 65536
    }
   },
   {
@@ -26828,9 +26892,9 @@
    "name": "MoonshotAI: Kimi K3.1 Pro (TEE)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00002",
-    "input_cache_read": "0.0000004",
-    "prompt": "0.000004"
+    "completion": "0.00001",
+    "input_cache_read": "0.0000002",
+    "prompt": "0.000002"
    },
    "reasoning": {
     "default_effort": "max",
@@ -26844,22 +26908,30 @@
     ]
    },
    "supported_parameters": [
+    "frequency_penalty",
     "include_reasoning",
     "logprobs",
     "max_tokens",
+    "presence_penalty",
     "reasoning",
     "reasoning_effort",
+    "repetition_penalty",
     "response_format",
+    "seed",
+    "stop",
     "structured_outputs",
+    "temperature",
     "tool_choice",
     "tools",
-    "top_logprobs"
+    "top_k",
+    "top_logprobs",
+    "top_p"
    ],
    "supported_voices": null,
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 65535
    }
   },
   {
@@ -40788,6 +40860,87 @@
     "input_modalities": [
      "text"
     ],
+    "instruct_type": null,
+    "modality": "text->text",
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Qwen3"
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "agentic_index": null,
+     "coding_agent_index": null,
+     "coding_index": null,
+     "cyber_index": null,
+     "decision_index": null,
+     "economics_index": null,
+     "engineering_index": null,
+     "finance_and_accounting_index": null,
+     "healthcare_and_medical_index": null,
+     "intelligence_index": null,
+     "legal_index": null,
+     "multilingual_index": 72,
+     "openness_index": 44,
+     "strategy_and_ops_index": null
+    },
+    "design_arena": []
+   },
+   "canonical_slug": "qwen/qwen3-30b-a3b-instruct-2507",
+   "context_length": 262144,
+   "created": 1753806965,
+   "default_parameters": {},
+   "description": "Qwen3-30B-A3B-Instruct-2507 is a 30.5B-parameter mixture-of-experts language model from Qwen, with 3.3B active parameters per inference. It operates in non-thinking mode and is designed for high-quality instruction following, multilingual understanding, and...",
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "expiration_date": null,
+   "hugging_face_id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+   "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+   "is_open_weight": true,
+   "knowledge_cutoff": "2025-06-30",
+   "links": {
+    "details": "/api/v1/models/qwen/qwen3-30b-a3b-instruct-2507/endpoints"
+   },
+   "name": "Qwen: Qwen3 30B A3B Instruct 2507 (TEE)",
+   "per_request_limits": null,
+   "pricing": {
+    "completion": "0.00000032",
+    "input_cache_read": "0.00000005",
+    "prompt": "0.0000001"
+   },
+   "supported_parameters": [
+    "frequency_penalty",
+    "logprobs",
+    "max_tokens",
+    "presence_penalty",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "supported_voices": null,
+   "top_provider": {
+    "context_length": 262144,
+    "is_moderated": false,
+    "max_completion_tokens": 65536
+   }
+  },
+  {
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
     "instruct_type": "qwen3",
     "modality": "text->text",
     "output_modalities": [
@@ -41244,6 +41397,91 @@
     "output_modalities": [
      "text"
     ],
+    "tokenizer": "Qwen"
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "agentic_index": null,
+     "coding_agent_index": null,
+     "coding_index": null,
+     "cyber_index": null,
+     "decision_index": null,
+     "economics_index": null,
+     "engineering_index": null,
+     "finance_and_accounting_index": null,
+     "healthcare_and_medical_index": null,
+     "intelligence_index": null,
+     "legal_index": null,
+     "multilingual_index": 79,
+     "openness_index": 42,
+     "strategy_and_ops_index": null
+    },
+    "design_arena": []
+   },
+   "canonical_slug": "qwen/qwen3-coder-next-2025-02-03",
+   "context_length": 262144,
+   "created": 1770164101,
+   "default_parameters": {
+    "frequency_penalty": null,
+    "temperature": 1,
+    "top_p": 0.95
+   },
+   "description": "Qwen3-Coder-Next is an open-weight causal language model optimized for coding agents and local development workflows. It uses a sparse MoE design with 80B total parameters and only 3B activated per...",
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "expiration_date": null,
+   "hugging_face_id": "Qwen/Qwen3-Coder-Next",
+   "id": "qwen/qwen3-coder-next:tee",
+   "is_open_weight": true,
+   "knowledge_cutoff": null,
+   "links": {
+    "details": "/api/v1/models/qwen/qwen3-coder-next-2025-02-03/endpoints"
+   },
+   "name": "Qwen: Qwen3 Coder Next (TEE)",
+   "per_request_limits": null,
+   "pricing": {
+    "completion": "0.0000008",
+    "input_cache_read": "0.0000000495",
+    "prompt": "0.00000011"
+   },
+   "supported_parameters": [
+    "frequency_penalty",
+    "logprobs",
+    "max_tokens",
+    "presence_penalty",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "supported_voices": null,
+   "top_provider": {
+    "context_length": 262144,
+    "is_moderated": false,
+    "max_completion_tokens": 65536
+   }
+  },
+  {
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "instruct_type": null,
+    "modality": "text->text",
+    "output_modalities": [
+     "text"
+    ],
     "tokenizer": "Qwen3"
    },
    "benchmarks": {
@@ -41490,6 +41728,95 @@
     "context_length": 262144,
     "is_moderated": false,
     "max_completion_tokens": 16384
+   }
+  },
+  {
+   "architecture": {
+    "input_modalities": [
+     "image",
+     "text"
+    ],
+    "instruct_type": null,
+    "modality": "text+image->text",
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Qwen3"
+   },
+   "benchmarks": {
+    "artificial_analysis": {
+     "agentic_index": null,
+     "coding_agent_index": null,
+     "coding_index": null,
+     "cyber_index": null,
+     "decision_index": null,
+     "economics_index": null,
+     "engineering_index": null,
+     "finance_and_accounting_index": null,
+     "healthcare_and_medical_index": null,
+     "intelligence_index": null,
+     "legal_index": null,
+     "multilingual_index": null,
+     "openness_index": 50,
+     "strategy_and_ops_index": null
+    },
+    "design_arena": []
+   },
+   "canonical_slug": "qwen/qwen3-vl-30b-a3b-instruct",
+   "context_length": 262144,
+   "created": 1759794476,
+   "default_parameters": {
+    "frequency_penalty": null,
+    "presence_penalty": null,
+    "repetition_penalty": 1,
+    "temperature": 0.7,
+    "top_k": 20,
+    "top_p": 0.8
+   },
+   "description": "Qwen3-VL-30B-A3B-Instruct is a multimodal model that unifies strong text generation with visual understanding for images and videos. Its Instruct variant optimizes instruction-following for general multimodal tasks. It excels in perception...",
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "expiration_date": null,
+   "hugging_face_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+   "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
+   "is_open_weight": true,
+   "knowledge_cutoff": "2025-03-31",
+   "links": {
+    "details": "/api/v1/models/qwen/qwen3-vl-30b-a3b-instruct/endpoints"
+   },
+   "name": "Qwen: Qwen3 VL 30B A3B Instruct (TEE)",
+   "per_request_limits": null,
+   "pricing": {
+    "completion": "0.00000065",
+    "input_cache_read": "0.000000085",
+    "prompt": "0.00000017"
+   },
+   "supported_parameters": [
+    "frequency_penalty",
+    "logprobs",
+    "max_tokens",
+    "presence_penalty",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "supported_voices": null,
+   "top_provider": {
+    "context_length": 262144,
+    "is_moderated": false,
+    "max_completion_tokens": 65536
    }
   },
   {
@@ -55828,9 +56155,9 @@
    "name": "MoonshotAI: Kimi Pro Latest (TEE)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00002",
-    "input_cache_read": "0.0000004",
-    "prompt": "0.000004"
+    "completion": "0.00001",
+    "input_cache_read": "0.0000002",
+    "prompt": "0.000002"
    },
    "reasoning": {
     "default_effort": "max",
@@ -55844,22 +56171,30 @@
     ]
    },
    "supported_parameters": [
+    "frequency_penalty",
     "include_reasoning",
     "logprobs",
     "max_tokens",
+    "presence_penalty",
     "reasoning",
     "reasoning_effort",
+    "repetition_penalty",
     "response_format",
+    "seed",
+    "stop",
     "structured_outputs",
+    "temperature",
     "tool_choice",
     "tools",
-    "top_logprobs"
+    "top_k",
+    "top_logprobs",
+    "top_p"
    ],
    "supported_voices": null,
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 65535
    }
   },
   {
@@ -56929,5 +57264,5 @@
  "links": {
   "next": null
  },
- "total_count": 491
+ "total_count": 495
 }
