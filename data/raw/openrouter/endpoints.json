@@ -564,10 +564,10 @@
      "name": "Doubleword | amazon/ergo-1.0-20261201",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000375",
+      "completion": "0.0000027",
       "discount": 0,
-      "input_cache_read": "0.00000004125",
-      "prompt": "0.00000125"
+      "input_cache_read": "0.0000000297",
+      "prompt": "0.0000009"
      },
      "provider_name": "Doubleword",
      "quantization": "mxfp4",
@@ -614,10 +614,10 @@
      "name": "Doubleword | amazon/ergo-1.0-20261201",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000375",
+      "completion": "0.0000027",
       "discount": 0,
-      "input_cache_read": "0.00000004125",
-      "prompt": "0.00000125"
+      "input_cache_read": "0.0000000297",
+      "prompt": "0.0000009"
      },
      "provider_name": "Doubleword",
      "quantization": "mxfp4",
@@ -10030,10 +10030,10 @@
      "name": "Baidu | deepseek/deepseek-v4-pro-20260813",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000396",
-      "discount": 0,
-      "input_cache_read": "0.000000042",
-      "prompt": "0.00000132"
+      "completion": "0.00000173844",
+      "discount": 0.561,
+      "input_cache_read": "0.000000018438",
+      "prompt": "0.00000057948"
      },
      "provider_name": "Baidu",
      "quantization": "fp8",
@@ -12651,10 +12651,10 @@
      "name": "Baidu | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000113",
-      "discount": 0,
-      "input_cache_read": "0.000000006",
-      "prompt": "0.00000028"
+      "completion": "0.00000039437",
+      "discount": 0.651,
+      "input_cache_read": "0.000000002094",
+      "prompt": "0.00000009772"
      },
      "provider_name": "Baidu",
      "quantization": "fp8",
@@ -12697,10 +12697,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000924",
+      "completion": "0.00000156",
       "discount": 0,
-      "input_cache_read": "0.0000000054",
-      "prompt": "0.000000231"
+      "input_cache_read": "0.0000000091",
+      "prompt": "0.00000039"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -12741,10 +12741,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000924",
+      "completion": "0.00000156",
       "discount": 0,
-      "input_cache_read": "0.0000000054",
-      "prompt": "0.000000231"
+      "input_cache_read": "0.0000000091",
+      "prompt": "0.00000039"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -12786,10 +12786,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000312",
+      "completion": "0.0000024",
       "discount": 0,
-      "input_cache_read": "0.0000000182",
-      "prompt": "0.00000078"
+      "input_cache_read": "0.000000014",
+      "prompt": "0.0000006"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -12821,60 +12821,6 @@
      },
      "supports_voice_cloning": false,
      "tag": "baseten/fast"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 943718,
-     "max_prompt_tokens": null,
-     "model_id": "deepseek/deepseek-v4.1-flash-1017",
-     "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-     "name": "Cloudflare | deepseek/deepseek-v4.1-flash-20261017",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.0000003",
-      "discount": 0,
-      "input_cache_read": "0.000000003",
-      "prompt": "0.000000075"
-     },
-     "provider_name": "Cloudflare",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "frequency_penalty",
-      "include_reasoning",
-      "logit_bias",
-      "logprobs",
-      "max_tokens",
-      "min_p",
-      "parallel_tool_calls",
-      "presence_penalty",
-      "reasoning",
-      "reasoning_effort",
-      "repetition_penalty",
-      "response_format",
-      "seed",
-      "stop",
-      "strict_tool_schemas",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_k",
-      "top_logprobs",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "cloudflare"
     },
     {
      "context_length": 1048576,
@@ -14893,10 +14839,10 @@
      "name": "StreamLake | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000042",
-      "discount": 0.65,
-      "input_cache_read": "0.0000000021",
-      "prompt": "0.000000105"
+      "completion": "0.00000036",
+      "discount": 0.7,
+      "input_cache_read": "0.0000000018",
+      "prompt": "0.00000009"
      },
      "provider_name": "StreamLake",
      "quantization": "fp8",
@@ -15555,10 +15501,10 @@
      "name": "Baidu | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000018",
-      "discount": 0.7,
-      "input_cache_read": "0.0000000009",
-      "prompt": "0.000000045"
+      "completion": "0.00000015",
+      "discount": 0.75,
+      "input_cache_read": "0.00000000075",
+      "prompt": "0.0000000375"
      },
      "provider_name": "Baidu",
      "quantization": "unknown",
@@ -15600,10 +15546,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000013",
+      "completion": "0.00000077",
       "discount": 0,
-      "input_cache_read": "0.0000000065",
-      "prompt": "0.000000325"
+      "input_cache_read": "0.0000000039",
+      "prompt": "0.0000001925"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -15643,10 +15589,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000013",
+      "completion": "0.00000077",
       "discount": 0,
-      "input_cache_read": "0.0000000065",
-      "prompt": "0.000000325"
+      "input_cache_read": "0.0000000039",
+      "prompt": "0.0000001925"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -15687,10 +15633,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000026",
+      "completion": "0.000002",
       "discount": 0,
-      "input_cache_read": "0.000000013",
-      "prompt": "0.00000065"
+      "input_cache_read": "0.00000001",
+      "prompt": "0.0000005"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -15782,10 +15728,10 @@
      "name": "Cloudflare | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000002",
+      "completion": "0.00000012",
       "discount": 0,
-      "input_cache_read": "0",
-      "prompt": "0.000000125"
+      "input_cache_read": "0.0000000038",
+      "prompt": "0.00000015"
      },
      "provider_name": "Cloudflare",
      "quantization": "fp8",
@@ -17716,10 +17662,10 @@
      "name": "Morph | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000286",
+      "completion": "0.00000027",
       "discount": 0,
       "input_cache_read": "0.000000002",
-      "prompt": "0.000000048"
+      "prompt": "0.000000045"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -18123,49 +18069,6 @@
      },
      "supports_voice_cloning": false,
      "tag": "pearl-research/fp4"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 65536,
-     "max_prompt_tokens": null,
-     "model_id": "deepseek/deepseek-v4.1-flash-1214",
-     "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-     "name": "Perplexity | deepseek/deepseek-v4.1-flash-20261214",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.00000042",
-      "discount": 0,
-      "input_cache_read": "0.0000000021",
-      "prompt": "0.000000105"
-     },
-     "provider_name": "Perplexity",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "max_completion_tokens",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "perplexity"
     },
     {
      "context_length": 1048576,
@@ -18607,10 +18510,10 @@
      "name": "StreamLake | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000048",
-      "discount": 0.6,
-      "input_cache_read": "0.0000000024",
-      "prompt": "0.00000012"
+      "completion": "0.0000003",
+      "discount": 0.75,
+      "input_cache_read": "0.0000000015",
+      "prompt": "0.000000075"
      },
      "provider_name": "StreamLake",
      "quantization": "fp8",
@@ -18653,10 +18556,10 @@
      "name": "Tenstorrent | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000024",
+      "completion": "0.0000008",
       "discount": 0,
-      "input_cache_read": "0.000000006",
-      "prompt": "0.00000006"
+      "input_cache_read": "0.000000005",
+      "prompt": "0.00000005"
      },
      "provider_name": "Tenstorrent",
      "quantization": "fp8",
@@ -19853,131 +19756,6 @@
    "id": "google/gemini-3-pro-image",
    "name": "Google: Nano Banana Pro (Gemini 3 Pro Image)"
   },
-  "google/gemini-3-pro-image-preview": {
-   "architecture": {
-    "input_modalities": [
-     "image",
-     "text"
-    ],
-    "instruct_type": null,
-    "modality": "text+image->text+image",
-    "output_modalities": [
-     "image",
-     "text"
-    ],
-    "tokenizer": "Gemini"
-   },
-   "created": 1763653797,
-   "description": "Nano Banana Pro is Google\u2019s most advanced image-generation and editing model, built on Gemini 3 Pro. It extends the original Nano Banana with significantly improved multimodal reasoning, real-world grounding, and...",
-   "endpoints": [
-    {
-     "context_length": 65536,
-     "max_completion_tokens": 32768,
-     "max_prompt_tokens": null,
-     "model_id": "google/gemini-3-pro-image-preview",
-     "model_name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-     "name": "Google AI Studio | google/gemini-3-pro-image-preview-20251120",
-     "native_tools": {
-      "openrouter:web_search": {
-       "type": "google_search"
-      }
-     },
-     "pricing": {
-      "audio": "0.000001",
-      "completion": "0.000006",
-      "discount": 0,
-      "image": "0.000001",
-      "image_output": "0.00006",
-      "input_audio_cache": "0.0000001",
-      "input_cache_read": "0.0000001",
-      "input_cache_write": "0.0000001875",
-      "internal_reasoning": "0.000006",
-      "prompt": "0.000001",
-      "web_search": "0.014"
-     },
-     "provider_name": "Google AI Studio",
-     "quantization": "unknown",
-     "service_tier": "flex",
-     "supported_parameters": [
-      "include_reasoning",
-      "max_tokens",
-      "reasoning",
-      "response_format",
-      "seed",
-      "stop",
-      "structured_outputs",
-      "temperature",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": false,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "google-ai-studio/global/flex"
-    },
-    {
-     "context_length": 65536,
-     "max_completion_tokens": 32768,
-     "max_prompt_tokens": null,
-     "model_id": "google/gemini-3-pro-image-preview",
-     "model_name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-     "name": "Google AI Studio | google/gemini-3-pro-image-preview-20251120",
-     "native_tools": {
-      "openrouter:web_search": {
-       "type": "google_search"
-      }
-     },
-     "pricing": {
-      "audio": "0.000002",
-      "completion": "0.000012",
-      "discount": 0,
-      "image": "0.000002",
-      "image_output": "0.00012",
-      "input_audio_cache": "0.0000002",
-      "input_cache_read": "0.0000002",
-      "input_cache_write": "0.000000375",
-      "internal_reasoning": "0.000012",
-      "prompt": "0.000002",
-      "web_search": "0.014"
-     },
-     "provider_name": "Google AI Studio",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "max_tokens",
-      "reasoning",
-      "response_format",
-      "seed",
-      "stop",
-      "structured_outputs",
-      "temperature",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": false,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "google-ai-studio/global"
-    }
-   ],
-   "id": "google/gemini-3-pro-image-preview",
-   "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)"
-  },
   "google/gemini-3.1-flash-image": {
    "architecture": {
     "input_modalities": [
@@ -20089,73 +19867,6 @@
    ],
    "id": "google/gemini-3.1-flash-image",
    "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image)"
-  },
-  "google/gemini-3.1-flash-image-preview": {
-   "architecture": {
-    "input_modalities": [
-     "image",
-     "text"
-    ],
-    "instruct_type": null,
-    "modality": "text+image->text+image",
-    "output_modalities": [
-     "image",
-     "text"
-    ],
-    "tokenizer": "Gemini"
-   },
-   "created": 1772119558,
-   "description": "Gemini 3.1 Flash Image Preview, a.k.a. \"Nano Banana 2,\" is Google\u2019s latest state of the art image generation and editing model, delivering Pro-level visual quality at Flash speed. It combines...",
-   "endpoints": [
-    {
-     "context_length": 65536,
-     "max_completion_tokens": 58982,
-     "max_prompt_tokens": null,
-     "model_id": "google/gemini-3.1-flash-image-preview",
-     "model_name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-     "name": "Google AI Studio | google/gemini-3.1-flash-image-preview-20260226",
-     "native_tools": {
-      "openrouter:web_search": {
-       "type": "google_search"
-      }
-     },
-     "pricing": {
-      "completion": "0.000003",
-      "discount": 0,
-      "image_output": "0.00006",
-      "prompt": "0.0000005",
-      "web_search": "0.014"
-     },
-     "provider_name": "Google AI Studio",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "seed",
-      "structured_outputs",
-      "temperature",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": false,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "google-ai-studio"
-    }
-   ],
-   "id": "google/gemini-3.1-flash-image-preview",
-   "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)"
   },
   "google/gemini-3.1-flash-lite": {
    "architecture": {
@@ -20603,188 +20314,6 @@
    ],
    "id": "google/gemini-3.1-flash-lite-image",
    "name": "Google: Nano Banana 2 Lite (Gemini 3.1 Flash Lite Image)"
-  },
-  "google/gemini-3.1-flash-lite-preview": {
-   "architecture": {
-    "input_modalities": [
-     "audio",
-     "file",
-     "image",
-     "text",
-     "video"
-    ],
-    "instruct_type": null,
-    "modality": "text+image+file+audio+video->text",
-    "output_modalities": [
-     "text"
-    ],
-    "tokenizer": "Gemini"
-   },
-   "created": 1772512673,
-   "description": "Gemini 3.1 Flash Lite Preview is Google's high-efficiency model optimized for high-volume use cases. It outperforms Gemini 2.5 Flash Lite on overall quality and approaches Gemini 2.5 Flash performance across...",
-   "endpoints": [
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 65536,
-     "max_prompt_tokens": null,
-     "model_id": "google/gemini-3.1-flash-lite-preview",
-     "model_name": "Google: Gemini 3.1 Flash Lite Preview",
-     "name": "Google AI Studio | google/gemini-3.1-flash-lite-preview-20260303",
-     "native_tools": {
-      "openrouter:web_search": {
-       "type": "google_search"
-      }
-     },
-     "pricing": {
-      "audio": "0.00000025",
-      "completion": "0.00000075",
-      "discount": 0,
-      "image": "0.000000125",
-      "input_audio_cache": "0.000000025",
-      "input_cache_read": "0.0000000125",
-      "input_cache_write": "0.0000000416666666666667",
-      "internal_reasoning": "0.00000075",
-      "prompt": "0.000000125",
-      "web_search": "0.014"
-     },
-     "provider_name": "Google AI Studio",
-     "quantization": "unknown",
-     "service_tier": "flex",
-     "supported_parameters": [
-      "include_reasoning",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "seed",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": false,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "google-ai-studio/flex"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 65536,
-     "max_prompt_tokens": null,
-     "model_id": "google/gemini-3.1-flash-lite-preview",
-     "model_name": "Google: Gemini 3.1 Flash Lite Preview",
-     "name": "Google AI Studio | google/gemini-3.1-flash-lite-preview-20260303",
-     "native_tools": {
-      "openrouter:web_search": {
-       "type": "google_search"
-      }
-     },
-     "pricing": {
-      "audio": "0.0000005",
-      "completion": "0.0000015",
-      "discount": 0,
-      "image": "0.00000025",
-      "input_audio_cache": "0.00000005",
-      "input_cache_read": "0.000000025",
-      "input_cache_write": "0.0000000833333333333333",
-      "internal_reasoning": "0.0000015",
-      "prompt": "0.00000025",
-      "web_search": "0.014"
-     },
-     "provider_name": "Google AI Studio",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "include_reasoning",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "seed",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": false,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "google-ai-studio"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 65536,
-     "max_prompt_tokens": null,
-     "model_id": "google/gemini-3.1-flash-lite-preview",
-     "model_name": "Google: Gemini 3.1 Flash Lite Preview",
-     "name": "Google AI Studio | google/gemini-3.1-flash-lite-preview-20260303",
-     "native_tools": {
-      "openrouter:web_search": {
-       "type": "google_search"
-      }
-     },
-     "pricing": {
-      "audio": "0.0000009",
-      "completion": "0.0000027",
-      "discount": 0,
-      "image": "0.00000045",
-      "input_audio_cache": "0.00000009",
-      "input_cache_read": "0.000000045",
-      "input_cache_write": "0.00000015",
-      "internal_reasoning": "0.0000027",
-      "prompt": "0.00000045",
-      "web_search": "0.014"
-     },
-     "provider_name": "Google AI Studio",
-     "quantization": "unknown",
-     "service_tier": "priority",
-     "supported_parameters": [
-      "include_reasoning",
-      "max_tokens",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "seed",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": false,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "google-ai-studio/priority"
-    }
-   ],
-   "id": "google/gemini-3.1-flash-lite-preview",
-   "name": "Google: Gemini 3.1 Flash Lite Preview"
   },
   "google/gemini-3.1-pro-preview": {
    "architecture": {
@@ -26928,10 +26457,10 @@
      "name": "PrimeIntellect | google/gemma-4-31b-it-20260402",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000142",
+      "completion": "0.000000189",
       "discount": 0,
-      "input_cache_read": "0.000000042",
-      "prompt": "0.000000085"
+      "input_cache_read": "0.000000056",
+      "prompt": "0.000000113"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -29558,7 +29087,7 @@
     },
     {
      "context_length": 262144,
-     "max_completion_tokens": 65536,
+     "max_completion_tokens": 235929,
      "max_prompt_tokens": null,
      "model_id": "meta/muse-glimmer-1.5",
      "model_name": "Meta: Muse Glimmer 1.5",
@@ -31210,17 +30739,17 @@
     },
     {
      "context_length": 1048576,
-     "max_completion_tokens": 131072,
+     "max_completion_tokens": 524288,
      "max_prompt_tokens": null,
      "model_id": "minimax/minimax-m3.1-flash",
      "model_name": "MiniMax: MiniMax M3.1 Flash",
      "name": "Doubleword | minimax/minimax-m3.1-flash-20261019",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000048",
+      "completion": "0.00000038",
       "discount": 0,
-      "input_cache_read": "0.000000011",
-      "prompt": "0.00000011"
+      "input_cache_read": "0.000000009",
+      "prompt": "0.00000009"
      },
      "provider_name": "Doubleword",
      "quantization": "nvfp4",
@@ -31421,9 +30950,9 @@
      "name": "Minimax | minimax/minimax-m3.1-flash-20261019",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000006",
+      "completion": "0.0000003",
       "discount": 0,
-      "input_cache_read": "0.000000015",
+      "input_cache_read": "0.0000000075",
       "overrides": [
        {
         "completion": "0.0000003",
@@ -31440,7 +30969,7 @@
         "utc_start": 100
        }
       ],
-      "prompt": "0.00000015"
+      "prompt": "0.000000075"
      },
      "provider_name": "Minimax",
      "quantization": "unknown",
@@ -34009,7 +33538,7 @@
      "pricing": {
       "completion": "0.00000341",
       "discount": 0,
-      "input_cache_read": "0.00000015",
+      "input_cache_read": "0.00000014",
       "prompt": "0.00000057"
      },
      "provider_name": "Inceptron",
@@ -37323,10 +36852,10 @@
      "name": "Morph | moonshotai/kimi-k3.1-pro-20261023",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000005953",
+      "completion": "0.000005157",
       "discount": 0,
-      "input_cache_read": "0.000000113",
-      "prompt": "0.000000917"
+      "input_cache_read": "0.000000098",
+      "prompt": "0.000000846"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -49840,10 +49369,10 @@
      "name": "BaseTen | openai/gpt-oss-120b",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000065",
+      "completion": "0.000000385",
       "discount": 0,
-      "input_cache_read": "0.00000013",
-      "prompt": "0.00000013"
+      "input_cache_read": "0.000000077",
+      "prompt": "0.000000077"
      },
      "provider_name": "BaseTen",
      "quantization": "fp4",
@@ -49885,10 +49414,10 @@
      "name": "BaseTen | openai/gpt-oss-120b",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000065",
+      "completion": "0.000000385",
       "discount": 0,
-      "input_cache_read": "0.00000013",
-      "prompt": "0.00000013"
+      "input_cache_read": "0.000000077",
+      "prompt": "0.000000077"
      },
      "provider_name": "BaseTen",
      "quantization": "fp4",
@@ -51601,6 +51130,7 @@
       "frequency_penalty",
       "max_tokens",
       "presence_penalty",
+      "structured_outputs",
       "temperature",
       "top_k",
       "top_p",
@@ -51662,6 +51192,7 @@
       "max_tokens",
       "presence_penalty",
       "reasoning",
+      "structured_outputs",
       "temperature",
       "top_k",
       "top_p",
@@ -51844,6 +51375,7 @@
       "max_tokens",
       "presence_penalty",
       "reasoning",
+      "structured_outputs",
       "temperature",
       "top_k",
       "top_p",
@@ -58060,10 +57592,10 @@
      "name": "Doubleword | qwen/qwen3.8-27b-20260814",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000135",
+      "completion": "0.0000018",
       "discount": 0,
-      "input_cache_read": "0.000000028",
-      "prompt": "0.00000014"
+      "input_cache_read": "0.000000036",
+      "prompt": "0.00000018"
      },
      "provider_name": "Doubleword",
      "quantization": "fp8",
@@ -61913,10 +61445,10 @@
      "name": "Venice | tencent/hy4-20261104",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000312625",
+      "completion": "0.000002501",
       "discount": 0,
-      "input_cache_read": "0.0000000525",
-      "prompt": "0.0000010425"
+      "input_cache_read": "0.000000042",
+      "prompt": "0.000000834"
      },
      "provider_name": "Venice",
      "quantization": "fp4",
@@ -63275,6 +62807,57 @@
      },
      "supports_voice_cloning": false,
      "tag": "cloudflare"
+    },
+    {
+     "context_length": 1048576,
+     "max_completion_tokens": 943718,
+     "max_prompt_tokens": null,
+     "model_id": "thinkingmachines/inkling-2-small",
+     "model_name": "Thinking Machines: Inkling 2 Small",
+     "name": "CoreWeave | thinkingmachines/inkling-2-small-20261107",
+     "native_tools": {},
+     "pricing": {
+      "completion": "0.000001",
+      "discount": 0,
+      "input_cache_read": "0.000000029",
+      "prompt": "0.0000003"
+     },
+     "provider_name": "CoreWeave",
+     "quantization": "nvfp4",
+     "service_tier": null,
+     "supported_parameters": [
+      "frequency_penalty",
+      "include_reasoning",
+      "logprobs",
+      "max_tokens",
+      "parallel_tool_calls",
+      "presence_penalty",
+      "reasoning",
+      "reasoning_effort",
+      "repetition_penalty",
+      "response_format",
+      "seed",
+      "stop",
+      "structured_outputs",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_k",
+      "top_logprobs",
+      "top_p"
+     ],
+     "supports_diarization": false,
+     "supports_image_reference": false,
+     "supports_implicit_caching": true,
+     "supports_multiple_audio_references": false,
+     "supports_tool_choice": {
+      "auto": true,
+      "function": false,
+      "none": true,
+      "required": true
+     },
+     "supports_voice_cloning": false,
+     "tag": "coreweave/nvfp4"
     },
     {
      "context_length": 1048576,
@@ -66148,10 +65731,10 @@
      "name": "PrimaLabs | xiaomi/mimo-v2.6-pro-20260921",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000528",
+      "completion": "0.000003168",
       "discount": 0,
-      "input_cache_read": "0.000000024",
-      "prompt": "0.00000264"
+      "input_cache_read": "0.0000000144",
+      "prompt": "0.000001584"
      },
      "provider_name": "PrimaLabs",
      "quantization": "fp8",
@@ -67849,27 +67432,29 @@
      "tag": "digitalocean"
     },
     {
-     "context_length": 262144,
-     "max_completion_tokens": 32768,
+     "context_length": 1048576,
+     "max_completion_tokens": 131072,
      "max_prompt_tokens": null,
      "model_id": "z-ai/glm-5.2",
      "model_name": "Z.ai: GLM 5.2",
-     "name": "Featherless | z-ai/glm-5.2-20260616",
+     "name": "Doubleword | z-ai/glm-5.2-20260616",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000264",
-      "discount": 0.4,
-      "input_cache_read": "0.000000156",
-      "prompt": "0.00000084"
+      "completion": "0.00000225",
+      "discount": 0,
+      "input_cache_read": "0.00000012",
+      "prompt": "0.00000075"
      },
-     "provider_name": "Featherless",
-     "quantization": "unknown",
+     "provider_name": "Doubleword",
+     "quantization": "fp8",
      "service_tier": null,
      "supported_parameters": [
       "frequency_penalty",
       "include_reasoning",
+      "logit_bias",
       "max_tokens",
       "min_p",
+      "parallel_tool_calls",
       "presence_penalty",
       "reasoning",
       "reasoning_effort",
@@ -67877,6 +67462,7 @@
       "response_format",
       "seed",
       "stop",
+      "structured_outputs",
       "temperature",
       "tool_choice",
       "tools",
@@ -67894,7 +67480,7 @@
       "required": false
      },
      "supports_voice_cloning": false,
-     "tag": "featherless"
+     "tag": "doubleword/fp8"
     },
     {
      "context_length": 1048576,
@@ -68459,10 +68045,10 @@
      "name": "BaseTen | z-ai/glm-5.3-20260816",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000572",
+      "completion": "0.000003388",
       "discount": 0,
-      "input_cache_read": "0.000000182",
-      "prompt": "0.00000182"
+      "input_cache_read": "0.0000001078",
+      "prompt": "0.000001078"
      },
      "provider_name": "BaseTen",
      "quantization": "fp4",
@@ -68505,10 +68091,10 @@
      "name": "BaseTen | z-ai/glm-5.3-20260816",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000572",
+      "completion": "0.000003388",
       "discount": 0,
-      "input_cache_read": "0.000000182",
-      "prompt": "0.00000182"
+      "input_cache_read": "0.0000001078",
+      "prompt": "0.000001078"
      },
      "provider_name": "BaseTen",
      "quantization": "fp4",
@@ -68552,10 +68138,10 @@
      "name": "BaseTen | z-ai/glm-5.3-20260816",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000858",
+      "completion": "0.000005082",
       "discount": 0,
-      "input_cache_read": "0.000000273",
-      "prompt": "0.00000273"
+      "input_cache_read": "0.0000001617",
+      "prompt": "0.000001617"
      },
      "provider_name": "BaseTen",
      "quantization": "fp8",
@@ -68596,10 +68182,10 @@
      "name": "BaseTen | z-ai/glm-5.3-20260816",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000858",
+      "completion": "0.000005082",
       "discount": 0,
-      "input_cache_read": "0.000000273",
-      "prompt": "0.00000273"
+      "input_cache_read": "0.0000001617",
+      "prompt": "0.000001617"
      },
      "provider_name": "BaseTen",
      "quantization": "fp8",
@@ -70252,6 +69838,50 @@
      "tag": "siliconflow/fp8"
     },
     {
+     "context_length": 1044480,
+     "max_completion_tokens": 131072,
+     "max_prompt_tokens": null,
+     "model_id": "z-ai/glm-5.3",
+     "model_name": "Z.ai: GLM 5.3",
+     "name": "Tenstorrent | z-ai/glm-5.3-20260816",
+     "native_tools": {},
+     "pricing": {
+      "completion": "0.0000025",
+      "discount": 0,
+      "input_cache_read": "0.00000014",
+      "prompt": "0.0000006"
+     },
+     "provider_name": "Tenstorrent",
+     "quantization": "fp8",
+     "service_tier": null,
+     "supported_parameters": [
+      "include_reasoning",
+      "max_tokens",
+      "parallel_tool_calls",
+      "reasoning",
+      "reasoning_effort",
+      "seed",
+      "stop",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_k",
+      "top_p"
+     ],
+     "supports_diarization": false,
+     "supports_image_reference": false,
+     "supports_implicit_caching": true,
+     "supports_multiple_audio_references": false,
+     "supports_tool_choice": {
+      "auto": true,
+      "function": false,
+      "none": true,
+      "required": false
+     },
+     "supports_voice_cloning": false,
+     "tag": "tenstorrent/fp8"
+    },
+    {
      "context_length": 1048575,
      "max_completion_tokens": 943717,
      "max_prompt_tokens": null,
@@ -70587,10 +70217,10 @@
      "name": "BaseTen | z-ai/glm-5.3-flash-20260826",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000385",
+      "completion": "0.00000065",
       "discount": 0,
-      "input_cache_read": "0.0000000231",
-      "prompt": "0.0000001155"
+      "input_cache_read": "0.000000039",
+      "prompt": "0.000000195"
      },
      "provider_name": "BaseTen",
      "quantization": "fp8",
@@ -70938,10 +70568,10 @@
      "name": "Doubleword | z-ai/glm-5.3-flash-20260826",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000044",
+      "completion": "0.00000034",
       "discount": 0,
-      "input_cache_read": "0.0000000234",
-      "prompt": "0.00000013"
+      "input_cache_read": "0.000000018",
+      "prompt": "0.0000001"
      },
      "provider_name": "Doubleword",
      "quantization": "fp4",
@@ -73992,55 +73622,6 @@
      },
      "supports_voice_cloning": false,
      "tag": "pearl-research/fp8"
-    },
-    {
-     "context_length": 1048576,
-     "max_completion_tokens": 943718,
-     "max_prompt_tokens": null,
-     "model_id": "z-ai/glm-5.4",
-     "model_name": "Z.ai: GLM 5.4",
-     "name": "PrimaLabs | z-ai/glm-5.4-20261202",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.000004",
-      "discount": 0,
-      "input_cache_read": "0.00000022",
-      "prompt": "0.0000012"
-     },
-     "provider_name": "PrimaLabs",
-     "quantization": "mxfp4",
-     "service_tier": null,
-     "supported_parameters": [
-      "frequency_penalty",
-      "include_reasoning",
-      "logprobs",
-      "max_tokens",
-      "parallel_tool_calls",
-      "presence_penalty",
-      "reasoning",
-      "reasoning_effort",
-      "response_format",
-      "seed",
-      "stop",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_logprobs",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "primalabs/mxfp4"
     },
     {
      "context_length": 1048576,
