@@ -10674,9 +10674,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000001",
-    "input_cache_read": "0.000000018",
-    "prompt": "0.00000002"
+    "completion": "0.00000006",
+    "input_cache_read": "0.0000000003",
+    "prompt": "0.000000015"
    },
    "reasoning": {
     "default_effort": "high",
@@ -10718,7 +10718,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 393216
    }
   },
   {
@@ -10844,8 +10844,8 @@
    "per_request_limits": null,
    "pricing": {
     "completion": "0.000000135",
-    "input_cache_read": "0.000000001",
-    "prompt": "0.000000023"
+    "input_cache_read": "0.000000002",
+    "prompt": "0.000000038"
    },
    "reasoning": {
     "default_effort": "high",
@@ -17818,9 +17818,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000019125",
-    "input_cache_read": "0.000000031875",
-    "prompt": "0.00000006375"
+    "completion": "0.000000225",
+    "input_cache_read": "0.0000000375",
+    "prompt": "0.000000075"
    },
    "reasoning": {
     "default_enabled": false,
@@ -18096,9 +18096,9 @@
    "name": "Google: Gemma 4 31B",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000000133",
-    "input_cache_read": "0.00000004",
-    "prompt": "0.00000008"
+    "completion": "0.000000136",
+    "input_cache_read": "0.000000041",
+    "prompt": "0.000000081"
    },
    "reasoning": {
     "default_enabled": false,
@@ -22626,8 +22626,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015",
     "overrides": [
      {
       "completion": "0.0000003",
@@ -22644,7 +22644,7 @@
       "utc_start": 100
      }
     ],
-    "prompt": "0.000000075"
+    "prompt": "0.00000015"
    },
    "reasoning": {
     "default_effort": "max",
@@ -55025,9 +55025,9 @@
    "name": "DeepSeek: DeepSeek Flash Latest",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000001",
-    "input_cache_read": "0.000000018",
-    "prompt": "0.00000002"
+    "completion": "0.00000006",
+    "input_cache_read": "0.0000000003",
+    "prompt": "0.000000015"
    },
    "reasoning": {
     "default_effort": "high",
@@ -55069,7 +55069,7 @@
    "top_provider": {
     "context_length": 1048576,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 393216
    }
   },
   {
