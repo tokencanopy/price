@@ -498,9 +498,9 @@
    "name": "Amazon Ergo (batch)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000001403",
+    "completion": "0.000001317",
     "input_cache_read": "0.000000015",
-    "prompt": "0.000000468"
+    "prompt": "0.00000044"
    },
    "reasoning": {
     "default_enabled": true,
@@ -18073,9 +18073,8 @@
    "name": "Google: Gemma 3 4B",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000005",
-    "input_cache_read": "0.00000002",
-    "prompt": "0.00000004"
+    "completion": "0.0000001",
+    "prompt": "0.00000005"
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -18098,7 +18097,7 @@
    "top_provider": {
     "context_length": 131072,
     "is_moderated": false,
-    "max_completion_tokens": 117964
+    "max_completion_tokens": 16384
    }
   },
   {
@@ -22335,84 +22334,6 @@
      "healthcare_and_medical_index": null,
      "intelligence_index": null,
      "legal_index": null,
-     "multilingual_index": null,
-     "openness_index": 50,
-     "strategy_and_ops_index": null
-    },
-    "design_arena": []
-   },
-   "canonical_slug": "microsoft/phi-4",
-   "context_length": 16384,
-   "created": 1736489872,
-   "default_parameters": {},
-   "description": "[Microsoft Research](/microsoft) Phi-4 is designed to perform well in complex reasoning tasks and can operate efficiently in situations with limited memory or where quick responses are needed. At 14 billion...",
-   "endpoints": [
-    "/api/v1/chat/completions",
-    "/api/v1/completions",
-    "/api/v1/messages",
-    "/api/v1/responses"
-   ],
-   "expiration_date": "2026-12-31",
-   "hugging_face_id": "microsoft/phi-4",
-   "id": "microsoft/phi-4",
-   "is_open_weight": true,
-   "knowledge_cutoff": "2024-06-30",
-   "links": {
-    "details": "/api/v1/models/microsoft/phi-4/endpoints"
-   },
-   "name": "Microsoft: Phi 4",
-   "per_request_limits": null,
-   "pricing": {
-    "completion": "0.00000014",
-    "prompt": "0.00000007"
-   },
-   "supported_parameters": [
-    "frequency_penalty",
-    "logit_bias",
-    "max_tokens",
-    "min_p",
-    "presence_penalty",
-    "repetition_penalty",
-    "response_format",
-    "seed",
-    "stop",
-    "structured_outputs",
-    "temperature",
-    "top_k",
-    "top_p"
-   ],
-   "supported_voices": null,
-   "top_provider": {
-    "context_length": 16384,
-    "is_moderated": false,
-    "max_completion_tokens": 14745
-   }
-  },
-  {
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "instruct_type": null,
-    "modality": "text->text",
-    "output_modalities": [
-     "text"
-    ],
-    "tokenizer": "Other"
-   },
-   "benchmarks": {
-    "artificial_analysis": {
-     "agentic_index": null,
-     "coding_agent_index": null,
-     "coding_index": null,
-     "cyber_index": null,
-     "decision_index": null,
-     "economics_index": null,
-     "engineering_index": null,
-     "finance_and_accounting_index": null,
-     "healthcare_and_medical_index": null,
-     "intelligence_index": null,
-     "legal_index": null,
      "multilingual_index": 84,
      "openness_index": 28,
      "strategy_and_ops_index": null
@@ -22975,8 +22896,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "completion": "0.0000003",
@@ -22993,7 +22914,7 @@
       "utc_start": 100
      }
     ],
-    "prompt": "0.00000015"
+    "prompt": "0.000000075"
    },
    "reasoning": {
     "default_effort": "max",
@@ -23364,219 +23285,6 @@
     "context_length": 1000000,
     "is_moderated": false,
     "max_completion_tokens": 524288
-   }
-  },
-  {
-   "architecture": {
-    "input_modalities": [
-     "file",
-     "text"
-    ],
-    "instruct_type": null,
-    "modality": "text+file->text",
-    "output_modalities": [
-     "text"
-    ],
-    "tokenizer": "Mistral"
-   },
-   "benchmarks": {
-    "design_arena": [
-     {
-      "arena": "models",
-      "category": "3d",
-      "elo": 952,
-      "rank": 137,
-      "win_rate": 45.6
-     },
-     {
-      "arena": "models",
-      "category": "codecategories",
-      "elo": 1048,
-      "rank": 147,
-      "win_rate": 38.5
-     },
-     {
-      "arena": "models",
-      "category": "dataviz",
-      "elo": 1009,
-      "rank": 126,
-      "win_rate": 41.1
-     },
-     {
-      "arena": "models",
-      "category": "gamedev",
-      "elo": 905,
-      "rank": 153,
-      "win_rate": 36.4
-     },
-     {
-      "arena": "models",
-      "category": "uicomponent",
-      "elo": 994,
-      "rank": 128,
-      "win_rate": 46.4
-     },
-     {
-      "arena": "models",
-      "category": "website",
-      "elo": 1054,
-      "rank": 150,
-      "win_rate": 37.8
-     }
-    ]
-   },
-   "canonical_slug": "mistralai/codestral-2508",
-   "context_length": 256000,
-   "created": 1754079630,
-   "default_parameters": {
-    "temperature": 0.3
-   },
-   "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-   "endpoints": [
-    "/api/v1/chat/completions",
-    "/api/v1/completions",
-    "/api/v1/messages",
-    "/api/v1/responses"
-   ],
-   "expiration_date": "2026-12-31",
-   "hugging_face_id": "",
-   "id": "mistralai/codestral-2508",
-   "is_open_weight": false,
-   "knowledge_cutoff": "2025-03-31",
-   "links": {
-    "details": "/api/v1/models/mistralai/codestral-2508/endpoints"
-   },
-   "name": "Mistral: Codestral 2508",
-   "per_request_limits": null,
-   "pricing": {
-    "completion": "0.0000009",
-    "input_cache_read": "0.00000003",
-    "prompt": "0.0000003"
-   },
-   "supported_parameters": [
-    "frequency_penalty",
-    "max_tokens",
-    "prediction",
-    "presence_penalty",
-    "response_format",
-    "seed",
-    "stop",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_p"
-   ],
-   "supported_voices": null,
-   "top_provider": {
-    "context_length": 256000,
-    "is_moderated": false,
-    "max_completion_tokens": 204800
-   }
-  },
-  {
-   "architecture": {
-    "input_modalities": [
-     "file",
-     "text"
-    ],
-    "instruct_type": null,
-    "modality": "text+file->text",
-    "output_modalities": [
-     "text"
-    ],
-    "tokenizer": "Mistral"
-   },
-   "benchmarks": {
-    "design_arena": [
-     {
-      "arena": "models",
-      "category": "3d",
-      "elo": 952,
-      "rank": 137,
-      "win_rate": 45.6
-     },
-     {
-      "arena": "models",
-      "category": "codecategories",
-      "elo": 1048,
-      "rank": 147,
-      "win_rate": 38.5
-     },
-     {
-      "arena": "models",
-      "category": "dataviz",
-      "elo": 1009,
-      "rank": 126,
-      "win_rate": 41.1
-     },
-     {
-      "arena": "models",
-      "category": "gamedev",
-      "elo": 905,
-      "rank": 153,
-      "win_rate": 36.4
-     },
-     {
-      "arena": "models",
-      "category": "uicomponent",
-      "elo": 994,
-      "rank": 128,
-      "win_rate": 46.4
-     },
-     {
-      "arena": "models",
-      "category": "website",
-      "elo": 1054,
-      "rank": 150,
-      "win_rate": 37.8
-     }
-    ]
-   },
-   "canonical_slug": "mistralai/codestral-2508",
-   "context_length": 256000,
-   "created": 1754079630,
-   "default_parameters": {
-    "temperature": 0.3
-   },
-   "description": "Mistral's cutting-edge language model for coding released end of July 2025. Codestral specializes in low-latency, high-frequency tasks such as fill-in-the-middle (FIM), code correction and test generation.\n\n[Blog Post](https://mistral.ai/news/codestral-25-08)",
-   "endpoints": [
-    "/api/v1/batches"
-   ],
-   "expiration_date": "2026-12-31",
-   "hugging_face_id": "",
-   "id": "mistralai/codestral-2508:batch",
-   "is_open_weight": false,
-   "knowledge_cutoff": "2025-03-31",
-   "links": {
-    "details": "/api/v1/models/mistralai/codestral-2508/endpoints"
-   },
-   "name": "Mistral: Codestral 2508 (batch)",
-   "per_request_limits": null,
-   "pricing": {
-    "completion": "0.00000045",
-    "input_cache_read": "0.000000015",
-    "prompt": "0.00000015"
-   },
-   "supported_parameters": [
-    "frequency_penalty",
-    "max_tokens",
-    "prediction",
-    "presence_penalty",
-    "response_format",
-    "seed",
-    "stop",
-    "structured_outputs",
-    "temperature",
-    "tool_choice",
-    "tools",
-    "top_p"
-   ],
-   "supported_voices": null,
-   "top_provider": {
-    "context_length": 256000,
-    "is_moderated": false,
-    "max_completion_tokens": 204800
    }
   },
   {
@@ -54926,6 +54634,212 @@
     "tokenizer": "Other"
    },
    "benchmarks": {
+    "artificial_analysis": {
+     "agentic_index": null,
+     "coding_agent_index": null,
+     "coding_index": null,
+     "cyber_index": null,
+     "decision_index": null,
+     "economics_index": 50,
+     "engineering_index": 43,
+     "finance_and_accounting_index": 50,
+     "healthcare_and_medical_index": 42,
+     "intelligence_index": 37,
+     "legal_index": 45,
+     "multilingual_index": null,
+     "openness_index": 44,
+     "strategy_and_ops_index": 50
+    },
+    "design_arena": [
+     {
+      "arena": "agents",
+      "category": "androidnative",
+      "elo": 1228,
+      "rank": 13,
+      "win_rate": 56.1
+     },
+     {
+      "arena": "agents",
+      "category": "blender3d",
+      "elo": 1128,
+      "rank": 16,
+      "win_rate": 51
+     },
+     {
+      "arena": "agents",
+      "category": "codetovideo",
+      "elo": 1173,
+      "rank": 14,
+      "win_rate": 56.7
+     },
+     {
+      "arena": "agents",
+      "category": "fullstack",
+      "elo": 1380,
+      "rank": 9,
+      "win_rate": 59.1
+     },
+     {
+      "arena": "agents",
+      "category": "godotgamedev",
+      "elo": 1262,
+      "rank": 6,
+      "win_rate": 62.3
+     },
+     {
+      "arena": "agents",
+      "category": "mobileapps",
+      "elo": 1277,
+      "rank": 7,
+      "win_rate": 57.9
+     },
+     {
+      "arena": "agents",
+      "category": "pdf",
+      "elo": 1234,
+      "rank": 17,
+      "win_rate": 56.9
+     },
+     {
+      "arena": "agents",
+      "category": "python-pptxslides",
+      "elo": 1168,
+      "rank": 21,
+      "win_rate": 50
+     },
+     {
+      "arena": "agents",
+      "category": "spreadsheet",
+      "elo": 1155,
+      "rank": 24,
+      "win_rate": 48.1
+     },
+     {
+      "arena": "agents",
+      "category": "webapps",
+      "elo": 1278,
+      "rank": 10,
+      "win_rate": 58.1
+     },
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 1306,
+      "rank": 24,
+      "win_rate": 54.3
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1340,
+      "rank": 34,
+      "win_rate": 48.9
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 1265,
+      "rank": 28,
+      "win_rate": 49.3
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1307,
+      "rank": 17,
+      "win_rate": 50.4
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 1305,
+      "rank": 53,
+      "win_rate": 46.8
+     }
+    ]
+   },
+   "canonical_slug": "z-ai/glm-5.4-20261202",
+   "context_length": 262144,
+   "created": 1796186836,
+   "default_parameters": {
+    "temperature": 1,
+    "top_p": 0.95
+   },
+   "description": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "expiration_date": null,
+   "hugging_face_id": "zai-org/GLM-5.4",
+   "id": "z-ai/glm-5.4:tee",
+   "is_open_weight": true,
+   "knowledge_cutoff": null,
+   "links": {
+    "details": "/api/v1/models/z-ai/glm-5.4-20261202/endpoints"
+   },
+   "name": "Z.ai: GLM 5.4 (TEE)",
+   "per_request_limits": null,
+   "pricing": {
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000025998",
+    "prompt": "0.0000014"
+   },
+   "reasoning": {
+    "default_effort": "max",
+    "default_enabled": true,
+    "mandatory": true,
+    "supported_efforts": [
+     "high",
+     "low",
+     "max"
+    ]
+   },
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "logprobs",
+    "max_tokens",
+    "parallel_tool_calls",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "repetition_penalty",
+    "response_format",
+    "seed",
+    "stop",
+    "structured_outputs",
+    "temperature",
+    "tool_choice",
+    "tools",
+    "top_k",
+    "top_logprobs",
+    "top_p"
+   ],
+   "supported_voices": null,
+   "top_provider": {
+    "context_length": 262144,
+    "is_moderated": false,
+    "max_completion_tokens": 131072
+   }
+  },
+  {
+   "architecture": {
+    "input_modalities": [
+     "image",
+     "text",
+     "video"
+    ],
+    "instruct_type": null,
+    "modality": "text+image+video->text",
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other"
+   },
+   "benchmarks": {
     "design_arena": [
      {
       "arena": "agents",
@@ -57574,22 +57488,24 @@
   },
   {
    "alias_target": {
-    "name": "Z.ai: GLM 5.3",
-    "slug": "z-ai/glm-5.3"
+    "name": "Z.ai: GLM 5.4",
+    "slug": "z-ai/glm-5.4"
    },
    "architecture": {
     "input_modalities": [
-     "text"
+     "image",
+     "text",
+     "video"
     ],
     "instruct_type": null,
-    "modality": "text->text",
+    "modality": "text+image+video->text",
     "output_modalities": [
      "text"
     ],
     "tokenizer": "Router"
    },
    "canonical_slug": "~z-ai/glm-latest",
-   "context_length": 1048576,
+   "context_length": 262144,
    "created": 1787151053,
    "default_parameters": {
     "temperature": 1,
@@ -57613,9 +57529,9 @@
    "name": "Z.ai: GLM Latest (TEE)",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000575",
-    "input_cache_read": "0.00000045",
-    "prompt": "0.0000018"
+    "completion": "0.0000044",
+    "input_cache_read": "0.00000025998",
+    "prompt": "0.0000014"
    },
    "reasoning": {
     "default_effort": "max",
@@ -57628,28 +57544,36 @@
     ]
    },
    "supported_parameters": [
+    "frequency_penalty",
     "include_reasoning",
     "logprobs",
     "max_tokens",
     "parallel_tool_calls",
+    "presence_penalty",
     "reasoning",
     "reasoning_effort",
+    "repetition_penalty",
     "response_format",
+    "seed",
+    "stop",
     "structured_outputs",
+    "temperature",
     "tool_choice",
     "tools",
-    "top_logprobs"
+    "top_k",
+    "top_logprobs",
+    "top_p"
    ],
    "supported_voices": null,
    "top_provider": {
-    "context_length": 1048576,
+    "context_length": 262144,
     "is_moderated": false,
-    "max_completion_tokens": 943718
+    "max_completion_tokens": 131072
    }
   }
  ],
  "links": {
   "next": null
  },
- "total_count": 491
+ "total_count": 489
 }
