@@ -18204,9 +18204,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000000120553",
-    "input_cache_read": "0.000000009225",
-    "prompt": "0.000000032878"
+    "completion": "0.000000221",
+    "input_cache_read": "0.00000002275",
+    "prompt": "0.0000000455"
    },
    "reasoning": {
     "default_enabled": false,
@@ -18482,9 +18482,9 @@
    "name": "Google: Gemma 4 31B",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000000098",
-    "input_cache_read": "0.000000029",
-    "prompt": "0.000000059"
+    "completion": "0.000000132",
+    "input_cache_read": "0.000000039",
+    "prompt": "0.000000079"
    },
    "reasoning": {
     "default_enabled": false,
@@ -22941,8 +22941,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "completion": "0.0000003",
@@ -22959,7 +22959,7 @@
       "utc_start": 100
      }
     ],
-    "prompt": "0.00000015"
+    "prompt": "0.000000075"
    },
    "reasoning": {
     "default_effort": "max",
@@ -23859,9 +23859,9 @@
    "name": "Mistral: Mistral 5 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000024",
-    "input_cache_read": "0.00000001",
-    "prompt": "0.000000084"
+    "completion": "0.00000048",
+    "input_cache_read": "0.00000002",
+    "prompt": "0.000000168"
    },
    "reasoning": {
     "default_effort": "high",
@@ -23981,9 +23981,9 @@
    "name": "Mistral: Mistral 5 Nano",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000012",
-    "input_cache_read": "0.000000005",
-    "prompt": "0.000000042"
+    "completion": "0.00000024",
+    "input_cache_read": "0.00000001",
+    "prompt": "0.000000084"
    },
    "reasoning": {
     "default_effort": "high",
@@ -45842,6 +45842,59 @@
   {
    "architecture": {
     "input_modalities": [
+     "text"
+    ],
+    "instruct_type": "none",
+    "modality": "text->text",
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other"
+   },
+   "canonical_slug": "river/river-1-base-20261231",
+   "context_length": 1048576,
+   "created": 1798811598,
+   "default_parameters": {},
+   "description": "River-1 Base is a pretrained base model, not a chat or instruction-tuned model. It predicts the continuation of raw text or code, so it won't reliably answer questions or follow...",
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "expiration_date": null,
+   "hugging_face_id": "riverai-org/River-1-Base",
+   "id": "river/river-1-base",
+   "is_open_weight": true,
+   "knowledge_cutoff": null,
+   "links": {
+    "details": "/api/v1/models/river/river-1-base-20261231/endpoints"
+   },
+   "name": "River: River-1 Base",
+   "per_request_limits": null,
+   "pricing": {
+    "completion": "0.000005",
+    "input_cache_read": "0.0000001",
+    "prompt": "0.000001"
+   },
+   "supported_parameters": [
+    "max_tokens",
+    "seed",
+    "stop",
+    "temperature",
+    "top_k",
+    "top_p"
+   ],
+   "supported_voices": null,
+   "top_provider": {
+    "context_length": 1048576,
+    "is_moderated": false,
+    "max_completion_tokens": 131072
+   }
+  },
+  {
+   "architecture": {
+    "input_modalities": [
      "file",
      "image",
      "text"
@@ -57649,5 +57702,5 @@
  "links": {
   "next": null
  },
- "total_count": 489
+ "total_count": 490
 }
