@@ -1125,3 +1125,43 @@ observed_at,source,platform,model_key,variant,region,metric,model_name,old_usd_p
 2027-01-02T06:27:24+00:00,openrouter,Inworld,zai-org/glm-5.4,unknown,,cache_read,Z.ai: GLM 5.4,0.22,,
 2027-01-02T06:27:24+00:00,openrouter,Inworld,zai-org/glm-5.4,unknown,,input,Z.ai: GLM 5.4,1.2,,
 2027-01-02T06:27:24+00:00,openrouter,Inworld,zai-org/glm-5.4,unknown,,output,Z.ai: GLM 5.4,4.0,,
+2027-01-02T12:30:32+00:00,openrouter,Baidu,deepseek-ai/deepseek-v4-pro,fp8,,input,DeepSeek: DeepSeek V4 Pro 0423,0.845,0.4225,-50.0
+2027-01-02T12:30:32+00:00,openrouter,Baidu,deepseek-ai/deepseek-v4-pro,fp8,,output,DeepSeek: DeepSeek V4 Pro 0423,1.69,0.845,-50.0
+2027-01-02T12:30:32+00:00,openrouter,Baidu,deepseek-ai/deepseek-v4-pro,fp8,,cache_read,DeepSeek: DeepSeek V4 Pro 0423,0.07,0.035,-50.0
+2027-01-02T12:30:32+00:00,openrouter,StreamLake,deepseek-ai/deepseek-v4-pro,fp8,,input,DeepSeek: DeepSeek V4 Pro 0423,,0.413772,
+2027-01-02T12:30:32+00:00,openrouter,StreamLake,deepseek-ai/deepseek-v4-pro,fp8,,output,DeepSeek: DeepSeek V4 Pro 0423,,0.827544,
+2027-01-02T12:30:32+00:00,openrouter,StreamLake,deepseek-ai/deepseek-v4-pro,fp8,,cache_read,DeepSeek: DeepSeek V4 Pro 0423,,0.034481,
+2027-01-02T12:30:32+00:00,openrouter,Wafer,deepseek-ai/deepseek-v4-pro-0813,mxfp4,,output,DeepSeek: DeepSeek V4 Pro 0813,2.6,2.08,-20.0
+2027-01-02T12:30:32+00:00,openrouter,Wafer,deepseek-ai/deepseek-v4-pro-0813,mxfp4,,cache_read,DeepSeek: DeepSeek V4 Pro 0813,0.0873,0.1135,30.01
+2027-01-02T12:30:32+00:00,openrouter,Baidu,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,input,DeepSeek: DeepSeek V4.1 Flash 1017,0.14,0.056,-60.0
+2027-01-02T12:30:32+00:00,openrouter,Baidu,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,output,DeepSeek: DeepSeek V4.1 Flash 1017,0.565,0.226,-60.0
+2027-01-02T12:30:32+00:00,openrouter,Baidu,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,cache_read,DeepSeek: DeepSeek V4.1 Flash 1017,0.003,0.0012,-60.0
+2027-01-02T12:30:32+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,input,DeepSeek: DeepSeek V4.1 Flash 1017,0.2,0.19,-5.0
+2027-01-02T12:30:32+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,output,DeepSeek: DeepSeek V4.1 Flash 1017,0.32,0.24,-25.0
+2027-01-02T12:30:32+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,cache_read,DeepSeek: DeepSeek V4.1 Flash 1017,0.016,0.014,-12.5
+2027-01-02T12:30:32+00:00,openrouter,Baidu,deepseek-ai/deepseek-v4.1-flash-1214,unknown,,input,DeepSeek: DeepSeek V4.1 Flash 1214,0.075,0.03,-60.0
+2027-01-02T12:30:32+00:00,openrouter,Baidu,deepseek-ai/deepseek-v4.1-flash-1214,unknown,,output,DeepSeek: DeepSeek V4.1 Flash 1214,0.3,0.12,-60.0
+2027-01-02T12:30:32+00:00,openrouter,Baidu,deepseek-ai/deepseek-v4.1-flash-1214,unknown,,cache_read,DeepSeek: DeepSeek V4.1 Flash 1214,0.0015,0.0006,-60.0
+2027-01-02T12:30:32+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1214,fp8,,input,DeepSeek: DeepSeek V4.1 Flash 1214,0.155,0.17,9.68
+2027-01-02T12:30:32+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1214,fp8,,cache_read,DeepSeek: DeepSeek V4.1 Flash 1214,0.012,0.009,-25.0
+2027-01-02T12:30:32+00:00,openrouter,PrimeIntellect,google/gemma-4-26b-a4b-it,bf16,,input,Google: Gemma 4 26B A4B ,0.049,0.036,-26.53
+2027-01-02T12:30:32+00:00,openrouter,PrimeIntellect,google/gemma-4-26b-a4b-it,bf16,,output,Google: Gemma 4 26B A4B ,0.175,0.129,-26.29
+2027-01-02T12:30:32+00:00,openrouter,PrimeIntellect,google/gemma-4-26b-a4b-it,bf16,,cache_read,Google: Gemma 4 26B A4B ,0.024,0.018,-25.0
+2027-01-02T12:30:32+00:00,openrouter,PrimeIntellect,google/gemma-4-31b-it,fp8,,input,Google: Gemma 4 31B,0.059,0.083,40.68
+2027-01-02T12:30:32+00:00,openrouter,PrimeIntellect,google/gemma-4-31b-it,fp8,,output,Google: Gemma 4 31B,0.098,0.14,42.86
+2027-01-02T12:30:32+00:00,openrouter,PrimeIntellect,google/gemma-4-31b-it,fp8,,cache_read,Google: Gemma 4 31B,0.029,0.042,44.83
+2027-01-02T12:30:32+00:00,openrouter,Morph,moonshotai/kimi-k3.1-pro,fp8,,input,MoonshotAI: Kimi K3.1 Pro,1.2,0.68,-43.33
+2027-01-02T12:30:32+00:00,openrouter,Morph,moonshotai/kimi-k3.1-pro,fp8,,output,MoonshotAI: Kimi K3.1 Pro,4.5,3.89,-13.56
+2027-01-02T12:30:32+00:00,openrouter,Morph,moonshotai/kimi-k3.1-pro,fp8,,cache_read,MoonshotAI: Kimi K3.1 Pro,0.15,0.096,-36.0
+2027-01-02T12:30:32+00:00,openrouter,PrimeIntellect,qwen/qwen3.8-27b,fp8,,input,Qwen: Qwen3.8 27B,0.04,0.057,42.5
+2027-01-02T12:30:32+00:00,openrouter,PrimeIntellect,qwen/qwen3.8-27b,fp8,,output,Qwen: Qwen3.8 27B,1.308,1.856,41.9
+2027-01-02T12:30:32+00:00,openrouter,PrimeIntellect,qwen/qwen3.8-27b,fp8,,cache_read,Qwen: Qwen3.8 27B,0.034,0.048,41.18
+2027-01-02T12:30:32+00:00,openrouter,OpenInference,zai-org/glm-5.3-flash,fp4,,input,Z.ai: GLM 5.3 Flash,0.15,0.12,-20.0
+2027-01-02T12:30:32+00:00,openrouter,OpenInference,zai-org/glm-5.3-flash,fp4,,output,Z.ai: GLM 5.3 Flash,0.6,0.45,-25.0
+2027-01-02T12:30:32+00:00,openrouter,OpenInference,zai-org/glm-5.3-flash,fp4,,cache_read,Z.ai: GLM 5.3 Flash,0.025,0.015,-40.0
+2027-01-02T12:30:32+00:00,openrouter,StreamLake,zai-org/glm-5.3-flash,fp8,,input,Z.ai: GLM 5.3 Flash,0.129855,0.11985,-7.7
+2027-01-02T12:30:32+00:00,openrouter,StreamLake,zai-org/glm-5.3-flash,fp8,,output,Z.ai: GLM 5.3 Flash,0.43285,0.3995,-7.7
+2027-01-02T12:30:32+00:00,openrouter,StreamLake,zai-org/glm-5.3-flash,fp8,,cache_read,Z.ai: GLM 5.3 Flash,0.025971,0.02397,-7.7
+2027-01-02T12:30:32+00:00,openrouter,Morph,zai-org/glm-5.4,nvfp4,,input,Z.ai: GLM 5.4,1.12,0.7,-37.5
+2027-01-02T12:30:32+00:00,openrouter,Morph,zai-org/glm-5.4,nvfp4,,output,Z.ai: GLM 5.4,0.9,1.05,16.67
+2027-01-02T12:30:32+00:00,openrouter,Morph,zai-org/glm-5.4,nvfp4,,cache_read,Z.ai: GLM 5.4,0.18,0.145,-19.44
