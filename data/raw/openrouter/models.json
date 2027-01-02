@@ -10210,9 +10210,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000024",
-    "input_cache_read": "0.000000024",
-    "prompt": "0.00000005"
+    "completion": "0.00000059",
+    "input_cache_read": "0.000000002",
+    "prompt": "0.00000013"
    },
    "reasoning": {
     "default_effort": "high",
@@ -18218,9 +18218,9 @@
    "name": "Google: Gemma 4 26B A4B ",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000000086",
-    "input_cache_read": "0.000000012",
-    "prompt": "0.000000024"
+    "completion": "0.000000120553",
+    "input_cache_read": "0.000000009225",
+    "prompt": "0.000000032878"
    },
    "reasoning": {
     "default_enabled": false,
@@ -18253,7 +18253,7 @@
    "top_provider": {
     "context_length": 262144,
     "is_moderated": false,
-    "max_completion_tokens": 32768
+    "max_completion_tokens": 235929
    }
   },
   {
@@ -18496,9 +18496,9 @@
    "name": "Google: Gemma 4 31B",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.000000132",
-    "input_cache_read": "0.000000039",
-    "prompt": "0.000000079"
+    "completion": "0.000000098",
+    "input_cache_read": "0.000000029",
+    "prompt": "0.000000059"
    },
    "reasoning": {
     "default_enabled": false,
@@ -22956,8 +22956,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000003",
-    "input_cache_read": "0.0000000075",
+    "completion": "0.0000006",
+    "input_cache_read": "0.000000015",
     "overrides": [
      {
       "completion": "0.0000003",
@@ -22974,7 +22974,7 @@
       "utc_start": 100
      }
     ],
-    "prompt": "0.000000075"
+    "prompt": "0.00000015"
    },
    "reasoning": {
     "default_effort": "max",
@@ -48876,6 +48876,130 @@
     ],
     "tokenizer": "Other"
    },
+   "benchmarks": {
+    "design_arena": [
+     {
+      "arena": "agents",
+      "category": "pdf",
+      "elo": 1086,
+      "rank": 52,
+      "win_rate": 38.2
+     },
+     {
+      "arena": "models",
+      "category": "3d",
+      "elo": 1015,
+      "rank": 123,
+      "win_rate": 22.1
+     },
+     {
+      "arena": "models",
+      "category": "codecategories",
+      "elo": 1168,
+      "rank": 118,
+      "win_rate": 28.4
+     },
+     {
+      "arena": "models",
+      "category": "dataviz",
+      "elo": 1119,
+      "rank": 103,
+      "win_rate": 31.4
+     },
+     {
+      "arena": "models",
+      "category": "gamedev",
+      "elo": 1040,
+      "rank": 122,
+      "win_rate": 25.4
+     },
+     {
+      "arena": "models",
+      "category": "uicomponent",
+      "elo": 1062,
+      "rank": 114,
+      "win_rate": 25.1
+     },
+     {
+      "arena": "models",
+      "category": "website",
+      "elo": 1185,
+      "rank": 115,
+      "win_rate": 31.6
+     }
+    ]
+   },
+   "canonical_slug": "upstage/solar-mini4-20260922",
+   "context_length": 524288,
+   "created": 1790160358,
+   "default_parameters": {},
+   "description": "Solar Mini 4 is Upstage's compact, cost-efficient language model, a 35B-parameter mixture-of-experts with 3B active parameters and a 524K context window. It is built for agentic use cases where response...",
+   "endpoints": [
+    "/api/v1/chat/completions",
+    "/api/v1/completions",
+    "/api/v1/messages",
+    "/api/v1/responses"
+   ],
+   "expiration_date": null,
+   "hugging_face_id": null,
+   "id": "upstage/solar-mini4",
+   "is_open_weight": false,
+   "knowledge_cutoff": null,
+   "links": {
+    "details": "/api/v1/models/upstage/solar-mini4-20260922/endpoints"
+   },
+   "name": "Upstage: Solar Mini 4",
+   "per_request_limits": null,
+   "pricing": {
+    "completion": "0.0000002",
+    "input_cache_read": "0.000000005",
+    "prompt": "0.00000005"
+   },
+   "reasoning": {
+    "default_effort": "medium",
+    "default_enabled": false,
+    "mandatory": false,
+    "supported_efforts": [
+     "high",
+     "low",
+     "max",
+     "medium",
+     "minimal",
+     "none",
+     "xhigh"
+    ]
+   },
+   "supported_parameters": [
+    "frequency_penalty",
+    "include_reasoning",
+    "max_tokens",
+    "presence_penalty",
+    "reasoning",
+    "reasoning_effort",
+    "response_format",
+    "structured_outputs",
+    "temperature",
+    "top_p"
+   ],
+   "supported_voices": null,
+   "top_provider": {
+    "context_length": 524288,
+    "is_moderated": false,
+    "max_completion_tokens": 131072
+   }
+  },
+  {
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "instruct_type": null,
+    "modality": "text->text",
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other"
+   },
    "canonical_slug": "upstage/solar-pro-4-contributor-20261125",
    "context_length": 524288,
    "created": 1795562304,
@@ -57741,5 +57865,5 @@
  "links": {
   "next": null
  },
- "total_count": 490
+ "total_count": 491
 }

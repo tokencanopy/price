@@ -7337,7 +7337,7 @@
       "prompt": "0.00000135"
      },
      "provider_name": "Inworld",
-     "quantization": "unknown",
+     "quantization": "nvfp4",
      "service_tier": "priority",
      "supported_parameters": [
       "frequency_penalty",
@@ -9571,7 +9571,7 @@
       "prompt": "0.0000013"
      },
      "provider_name": "Inworld",
-     "quantization": "unknown",
+     "quantization": "fp8",
      "service_tier": null,
      "supported_parameters": [
       "frequency_penalty",
@@ -9602,7 +9602,7 @@
       "required": true
      },
      "supports_voice_cloning": false,
-     "tag": "inworld/us"
+     "tag": "inworld/fp8"
     },
     {
      "context_length": 1048576,
@@ -10408,7 +10408,7 @@
       "prompt": "0.00000132"
      },
      "provider_name": "Inworld",
-     "quantization": "unknown",
+     "quantization": "fp8",
      "service_tier": null,
      "supported_parameters": [
       "frequency_penalty",
@@ -10439,7 +10439,7 @@
       "required": true
      },
      "supports_voice_cloning": false,
-     "tag": "inworld/us"
+     "tag": "inworld/fp8"
     },
     {
      "context_length": 1048576,
@@ -11901,10 +11901,10 @@
      "name": "PrimeIntellect | deepseek/deepseek-v4.1-flash-20260910",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000565",
+      "completion": "0.000000371",
       "discount": 0,
-      "input_cache_read": "0.000000003",
-      "prompt": "0.000000141"
+      "input_cache_read": "0.000000002",
+      "prompt": "0.000000093"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -12605,10 +12605,10 @@
      "name": "Baidu | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000226",
-      "discount": 0.8,
-      "input_cache_read": "0.0000000012",
-      "prompt": "0.000000056"
+      "completion": "0.000000565",
+      "discount": 0.5,
+      "input_cache_read": "0.000000003",
+      "prompt": "0.00000014"
      },
      "provider_name": "Baidu",
      "quantization": "fp8",
@@ -13148,10 +13148,10 @@
      "name": "Doubleword | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000052",
+      "completion": "0.00000056",
       "discount": 0,
-      "input_cache_read": "0.0000000078",
-      "prompt": "0.00000013"
+      "input_cache_read": "0.0000000098",
+      "prompt": "0.00000014"
      },
      "provider_name": "Doubleword",
      "quantization": "fp8",
@@ -14099,10 +14099,10 @@
      "name": "Morph | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000301",
+      "completion": "0.00000032",
       "discount": 0,
-      "input_cache_read": "0.000000015",
-      "prompt": "0.000000188"
+      "input_cache_read": "0.000000016",
+      "prompt": "0.0000002"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -14803,10 +14803,10 @@
      "name": "StreamLake | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000036",
-      "discount": 0.7,
-      "input_cache_read": "0.0000000018",
-      "prompt": "0.00000009"
+      "completion": "0.0000003",
+      "discount": 0.75,
+      "input_cache_read": "0.0000000015",
+      "prompt": "0.000000075"
      },
      "provider_name": "StreamLake",
      "quantization": "fp8",
@@ -15417,10 +15417,10 @@
      "name": "Baidu | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000012",
-      "discount": 0.8,
-      "input_cache_read": "0.0000000006",
-      "prompt": "0.00000003"
+      "completion": "0.0000003",
+      "discount": 0.5,
+      "input_cache_read": "0.0000000015",
+      "prompt": "0.000000075"
      },
      "provider_name": "Baidu",
      "quantization": "unknown",
@@ -17241,7 +17241,7 @@
       "prompt": "0.000000105"
      },
      "provider_name": "Inworld",
-     "quantization": "unknown",
+     "quantization": "fp8",
      "service_tier": null,
      "supported_parameters": [
       "frequency_penalty",
@@ -17275,7 +17275,7 @@
       "required": true
      },
      "supports_voice_cloning": false,
-     "tag": "inworld/us"
+     "tag": "inworld/fp8"
     },
     {
      "context_length": 1048576,
@@ -17527,10 +17527,10 @@
      "name": "Morph | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000018",
+      "completion": "0.00000011",
       "discount": 0,
-      "input_cache_read": "0.000000011",
-      "prompt": "0.000000145"
+      "input_cache_read": "0.000000012",
+      "prompt": "0.000000155"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -25446,10 +25446,10 @@
      "name": "PrimeIntellect | google/gemma-4-26b-a4b-it-20260403",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000086",
+      "completion": "0.000000175",
       "discount": 0,
-      "input_cache_read": "0.000000012",
-      "prompt": "0.000000024"
+      "input_cache_read": "0.000000024",
+      "prompt": "0.000000049"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "bf16",
@@ -26139,7 +26139,7 @@
       "prompt": "0.0000001105"
      },
      "provider_name": "Inworld",
-     "quantization": "unknown",
+     "quantization": "nvfp4",
      "service_tier": null,
      "supported_parameters": [
       "frequency_penalty",
@@ -26172,7 +26172,7 @@
       "required": true
      },
      "supports_voice_cloning": false,
-     "tag": "inworld/us"
+     "tag": "inworld/nvfp4"
     },
     {
      "context_length": 262144,
@@ -26425,10 +26425,10 @@
      "name": "PrimeIntellect | google/gemma-4-31b-it-20260402",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000132",
+      "completion": "0.000000098",
       "discount": 0,
-      "input_cache_read": "0.000000039",
-      "prompt": "0.000000079"
+      "input_cache_read": "0.000000029",
+      "prompt": "0.000000059"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -29017,7 +29017,7 @@
       "prompt": "0.0000003"
      },
      "provider_name": "Inworld",
-     "quantization": "unknown",
+     "quantization": "nvfp4",
      "service_tier": null,
      "supported_parameters": [
       "frequency_penalty",
@@ -29051,7 +29051,7 @@
       "required": true
      },
      "supports_voice_cloning": false,
-     "tag": "inworld/us"
+     "tag": "inworld/nvfp4"
     },
     {
      "context_length": 524288,
@@ -30760,9 +30760,9 @@
      "name": "Minimax | minimax/minimax-m3.1-flash-20261019",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000003",
+      "completion": "0.0000006",
       "discount": 0,
-      "input_cache_read": "0.0000000075",
+      "input_cache_read": "0.000000015",
       "overrides": [
        {
         "completion": "0.0000003",
@@ -30779,7 +30779,7 @@
         "utc_start": 100
        }
       ],
-      "prompt": "0.000000075"
+      "prompt": "0.00000015"
      },
      "provider_name": "Minimax",
      "quantization": "unknown",
@@ -34793,7 +34793,7 @@
      "supports_implicit_caching": true,
      "supports_multiple_audio_references": false,
      "supports_tool_choice": {
-      "auto": true,
+      "auto": false,
       "function": true,
       "none": true,
       "required": true
@@ -35735,7 +35735,7 @@
      "supports_implicit_caching": true,
      "supports_multiple_audio_references": false,
      "supports_tool_choice": {
-      "auto": false,
+      "auto": true,
       "function": true,
       "none": false,
       "required": true
@@ -36501,10 +36501,10 @@
      "name": "Morph | moonshotai/kimi-k3.1-pro-20261023",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000009091",
+      "completion": "0.0000045",
       "discount": 0,
-      "input_cache_read": "0.000000173",
-      "prompt": "0.000001405"
+      "input_cache_read": "0.00000015",
+      "prompt": "0.0000012"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -49820,10 +49820,10 @@
      "name": "PrimeIntellect | openai/gpt-oss-120b",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000158",
+      "completion": "0.000000203",
       "discount": 0,
-      "input_cache_read": "0.000000066",
-      "prompt": "0.000000074"
+      "input_cache_read": "0.000000085",
+      "prompt": "0.000000095"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp4",
@@ -57830,10 +57830,10 @@
      "name": "PrimeIntellect | qwen/qwen3.8-27b-20260814",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000001402",
+      "completion": "0.000001308",
       "discount": 0,
-      "input_cache_read": "0.000000036",
-      "prompt": "0.000000043"
+      "input_cache_read": "0.000000034",
+      "prompt": "0.00000004"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -57882,10 +57882,10 @@
      "name": "PrimeIntellect | qwen/qwen3.8-27b-20260814",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000001582",
+      "completion": "0.000001476",
       "discount": 0,
-      "input_cache_read": "0.000000036",
-      "prompt": "0.000000173"
+      "input_cache_read": "0.000000034",
+      "prompt": "0.000000161"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -63567,6 +63567,70 @@
    "id": "upstage/solar-mini-4-5",
    "name": "Upstage: Solar Mini 4.5"
   },
+  "upstage/solar-mini4": {
+   "architecture": {
+    "input_modalities": [
+     "text"
+    ],
+    "instruct_type": null,
+    "modality": "text->text",
+    "output_modalities": [
+     "text"
+    ],
+    "tokenizer": "Other"
+   },
+   "created": 1795562304,
+   "description": "Solar Mini 4.5 is Upstage's compact language model, built on a proprietary mixture-of-experts architecture with 34B total and 3B active parameters and a 524K context window. It is a step...",
+   "endpoints": [
+    {
+     "context_length": 524288,
+     "max_completion_tokens": 131072,
+     "max_prompt_tokens": null,
+     "model_id": "upstage/solar-mini-4-5",
+     "model_name": "Upstage: Solar Mini 4.5",
+     "name": "Upstage | upstage/solar-mini-4-5-20261125",
+     "native_tools": {},
+     "pricing": {
+      "completion": "0.00000012",
+      "discount": 0.7,
+      "input_cache_read": "0.000000003",
+      "prompt": "0.00000003"
+     },
+     "provider_name": "Upstage",
+     "quantization": "unknown",
+     "service_tier": null,
+     "supported_parameters": [
+      "frequency_penalty",
+      "include_reasoning",
+      "max_tokens",
+      "parallel_tool_calls",
+      "presence_penalty",
+      "reasoning",
+      "reasoning_effort",
+      "response_format",
+      "structured_outputs",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_p"
+     ],
+     "supports_diarization": false,
+     "supports_image_reference": false,
+     "supports_implicit_caching": true,
+     "supports_multiple_audio_references": false,
+     "supports_tool_choice": {
+      "auto": true,
+      "function": true,
+      "none": true,
+      "required": true
+     },
+     "supports_voice_cloning": false,
+     "tag": "upstage/zdr"
+    }
+   ],
+   "id": "upstage/solar-mini-4-5",
+   "name": "Upstage: Solar Mini 4.5"
+  },
   "upstage/solar-pro-4-contributor": {
    "architecture": {
     "input_modalities": [
@@ -65787,7 +65851,7 @@
       "prompt": "0.0000003655"
      },
      "provider_name": "Inworld",
-     "quantization": "unknown",
+     "quantization": "fp8",
      "service_tier": null,
      "supported_parameters": [
       "frequency_penalty",
@@ -65817,7 +65881,7 @@
       "required": true
      },
      "supports_voice_cloning": false,
-     "tag": "inworld/us"
+     "tag": "inworld/fp8"
     },
     {
      "context_length": 1048576,
@@ -71222,7 +71286,7 @@
       "prompt": "0.0000001275"
      },
      "provider_name": "Inworld",
-     "quantization": "unknown",
+     "quantization": "nvfp4",
      "service_tier": null,
      "supported_parameters": [
       "frequency_penalty",
@@ -71255,7 +71319,7 @@
       "required": true
      },
      "supports_voice_cloning": false,
-     "tag": "inworld/us"
+     "tag": "inworld/nvfp4"
     },
     {
      "context_length": 1048576,
@@ -71718,10 +71782,10 @@
      "name": "OpenInference | z-ai/glm-5.3-flash-20260826",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000055",
+      "completion": "0.0000006",
       "discount": 0,
-      "input_cache_read": "0.00000003",
-      "prompt": "0.00000012"
+      "input_cache_read": "0.000000025",
+      "prompt": "0.00000015"
      },
      "provider_name": "OpenInference",
      "quantization": "fp4",
@@ -72362,10 +72426,10 @@
      "name": "StreamLake | z-ai/glm-5.3-flash-20260826",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000003995",
-      "discount": 0.201,
-      "input_cache_read": "0.00000002397",
-      "prompt": "0.00000011985"
+      "completion": "0.00000043285",
+      "discount": 0.1343,
+      "input_cache_read": "0.000000025971",
+      "prompt": "0.000000129855"
      },
      "provider_name": "StreamLake",
      "quantization": "fp8",
@@ -73426,7 +73490,7 @@
       "prompt": "0.0000012"
      },
      "provider_name": "Inworld",
-     "quantization": "unknown",
+     "quantization": "nvfp4",
      "service_tier": null,
      "supported_parameters": [
       "frequency_penalty",
@@ -73459,7 +73523,7 @@
       "required": true
      },
      "supports_voice_cloning": false,
-     "tag": "inworld/us"
+     "tag": "inworld/nvfp4"
     },
     {
      "context_length": 1048576,
@@ -73619,10 +73683,10 @@
      "name": "Morph | z-ai/glm-5.4-20261202",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000005",
+      "completion": "0.0000032",
       "discount": 0,
-      "input_cache_read": "0.00000024",
-      "prompt": "0.0000016"
+      "input_cache_read": "0.00000018",
+      "prompt": "0.0000012"
      },
      "provider_name": "Morph",
      "quantization": "nvfp4",
