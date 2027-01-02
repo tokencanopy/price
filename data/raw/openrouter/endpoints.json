@@ -11946,10 +11946,10 @@
      "name": "PrimeIntellect | deepseek/deepseek-v4.1-flash-20260910",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000371",
+      "completion": "0.000000491",
       "discount": 0,
       "input_cache_read": "0.000000002",
-      "prompt": "0.000000093"
+      "prompt": "0.000000123"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -14144,10 +14144,10 @@
      "name": "Morph | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000024",
+      "completion": "0.00000025",
       "discount": 0,
-      "input_cache_read": "0.000000014",
-      "prompt": "0.00000019"
+      "input_cache_read": "0.000000016",
+      "prompt": "0.000000215"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -17572,10 +17572,10 @@
      "name": "Morph | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000011",
+      "completion": "0.000000105",
       "discount": 0,
-      "input_cache_read": "0.000000009",
-      "prompt": "0.00000017"
+      "input_cache_read": "0.00000001",
+      "prompt": "0.000000175"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -18521,10 +18521,10 @@
      "name": "StreamLake | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000048",
-      "discount": 0.6,
-      "input_cache_read": "0.0000000024",
-      "prompt": "0.00000012"
+      "completion": "0.0000003",
+      "discount": 0.75,
+      "input_cache_read": "0.0000000015",
+      "prompt": "0.000000075"
      },
      "provider_name": "StreamLake",
      "quantization": "fp8",
@@ -25491,10 +25491,10 @@
      "name": "PrimeIntellect | google/gemma-4-26b-a4b-it-20260403",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000129",
+      "completion": "0.000000282",
       "discount": 0,
-      "input_cache_read": "0.000000018",
-      "prompt": "0.000000036"
+      "input_cache_read": "0.000000039",
+      "prompt": "0.000000078"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "bf16",
@@ -30805,9 +30805,9 @@
      "name": "Minimax | minimax/minimax-m3.1-flash-20261019",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000006",
+      "completion": "0.0000003",
       "discount": 0,
-      "input_cache_read": "0.000000015",
+      "input_cache_read": "0.0000000075",
       "overrides": [
        {
         "completion": "0.0000003",
@@ -30824,7 +30824,7 @@
         "utc_start": 100
        }
       ],
-      "prompt": "0.00000015"
+      "prompt": "0.000000075"
      },
      "provider_name": "Minimax",
      "quantization": "unknown",
@@ -34901,6 +34901,59 @@
     },
     {
      "context_length": 1048576,
+     "max_completion_tokens": 943718,
+     "max_prompt_tokens": null,
+     "model_id": "moonshotai/kimi-k3",
+     "model_name": "MoonshotAI: Kimi K3",
+     "name": "Particle AI | moonshotai/kimi-k3-20260715",
+     "native_tools": {},
+     "pricing": {
+      "completion": "0.000015",
+      "discount": 0,
+      "input_cache_read": "0.00000046",
+      "prompt": "0.0000035"
+     },
+     "provider_name": "Particle AI",
+     "quantization": "mxfp4",
+     "service_tier": "priority",
+     "supported_parameters": [
+      "frequency_penalty",
+      "include_reasoning",
+      "logit_bias",
+      "logprobs",
+      "max_tokens",
+      "min_p",
+      "parallel_tool_calls",
+      "presence_penalty",
+      "reasoning",
+      "reasoning_effort",
+      "repetition_penalty",
+      "response_format",
+      "seed",
+      "stop",
+      "structured_outputs",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_k",
+      "top_logprobs",
+      "top_p"
+     ],
+     "supports_diarization": false,
+     "supports_image_reference": false,
+     "supports_implicit_caching": true,
+     "supports_multiple_audio_references": false,
+     "supports_tool_choice": {
+      "auto": true,
+      "function": true,
+      "none": true,
+      "required": true
+     },
+     "supports_voice_cloning": false,
+     "tag": "particle-ai/mxfp4/fast"
+    },
+    {
+     "context_length": 1048576,
      "max_completion_tokens": 1048575,
      "max_prompt_tokens": null,
      "model_id": "moonshotai/kimi-k3",
@@ -36308,10 +36361,10 @@
      "name": "Io Net | moonshotai/kimi-k3.1-pro-20261023",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000064",
-      "discount": 0.2,
-      "input_cache_read": "0.000000136",
-      "prompt": "0.00000136"
+      "completion": "0.0000056",
+      "discount": 0.3,
+      "input_cache_read": "0.000000119",
+      "prompt": "0.00000119"
      },
      "provider_name": "Io Net",
      "quantization": "fp4",
@@ -36546,10 +36599,10 @@
      "name": "Morph | moonshotai/kimi-k3.1-pro-20261023",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000389",
+      "completion": "0.0000056",
       "discount": 0,
-      "input_cache_read": "0.000000096",
-      "prompt": "0.00000068"
+      "input_cache_read": "0.00000012",
+      "prompt": "0.00000112"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -36906,7 +36959,7 @@
       "completion": "0.00001",
       "discount": 0,
       "input_cache_read": "0.0000002",
-      "prompt": "0.000002"
+      "prompt": "0.0000015"
      },
      "provider_name": "Reka",
      "quantization": "unknown",
@@ -49865,10 +49918,10 @@
      "name": "PrimeIntellect | openai/gpt-oss-120b",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000203",
+      "completion": "0.000000112",
       "discount": 0,
-      "input_cache_read": "0.000000085",
-      "prompt": "0.000000095"
+      "input_cache_read": "0.000000047",
+      "prompt": "0.000000052"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp4",
@@ -57875,10 +57928,10 @@
      "name": "PrimeIntellect | qwen/qwen3.8-27b-20260814",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000001856",
+      "completion": "0.000001308",
       "discount": 0,
-      "input_cache_read": "0.000000048",
-      "prompt": "0.000000057"
+      "input_cache_read": "0.000000034",
+      "prompt": "0.00000004"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -57927,10 +57980,10 @@
      "name": "PrimeIntellect | qwen/qwen3.8-27b-20260814",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000002094",
+      "completion": "0.000001476",
       "discount": 0,
-      "input_cache_read": "0.000000048",
-      "prompt": "0.000000228"
+      "input_cache_read": "0.000000034",
+      "prompt": "0.000000161"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -60943,59 +60996,6 @@
    ],
    "id": "scaledown/summarize",
    "name": "ScaleDown: Summarize"
-  },
-  "scaledown/toolcall-fast": {
-   "architecture": {
-    "input_modalities": [
-     "text"
-    ],
-    "instruct_type": null,
-    "modality": "text->text",
-    "output_modalities": [
-     "text"
-    ],
-    "tokenizer": "Other"
-   },
-   "created": 1797356898,
-   "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you...",
-   "endpoints": [
-    {
-     "context_length": 100000,
-     "max_completion_tokens": 90000,
-     "max_prompt_tokens": null,
-     "model_id": "scaledown/toolcall-fast",
-     "model_name": "ScaleDown: Toolcall Fast",
-     "name": "ScaleDown | scaledown/toolcall-fast-20261215",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0",
-      "discount": 0.2,
-      "prompt": "0.00000004"
-     },
-     "provider_name": "ScaleDown",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "max_tokens",
-      "tool_choice",
-      "tools"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": false,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": false,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "scaledown/us"
-    }
-   ],
-   "id": "scaledown/toolcall-fast",
-   "name": "ScaleDown: Toolcall Fast"
   },
   "stepfun/step-3.7-flash": {
    "architecture": {
@@ -67887,10 +67887,10 @@
      "name": "Wafer | z-ai/glm-5.2-20260616",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000052",
+      "completion": "0.00000468",
       "discount": 0,
-      "input_cache_read": "0.000000055",
-      "prompt": "0.000000065"
+      "input_cache_read": "0.0000000715",
+      "prompt": "0.0000000845"
      },
      "provider_name": "Wafer",
      "quantization": "fp4",
@@ -73675,10 +73675,10 @@
      "name": "Morph | z-ai/glm-5.4-20261202",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000105",
+      "completion": "0.00000215",
       "discount": 0,
-      "input_cache_read": "0.000000145",
-      "prompt": "0.0000007"
+      "input_cache_read": "0.000000155",
+      "prompt": "0.00000095"
      },
      "provider_name": "Morph",
      "quantization": "nvfp4",

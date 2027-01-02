@@ -10310,9 +10310,9 @@
    "name": "DeepSeek: DeepSeek V4.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000059",
-    "input_cache_read": "0.000000002",
-    "prompt": "0.00000013"
+    "completion": "0.00000024",
+    "input_cache_read": "0.000000024",
+    "prompt": "0.00000005"
    },
    "reasoning": {
     "default_effort": "high",
@@ -20137,9 +20137,8 @@
    "name": "Meta: Llama 3.1 8B Instruct",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.00000008",
-    "input_cache_read": "0.000000025",
-    "prompt": "0.00000005"
+    "completion": "0.00000004",
+    "prompt": "0.00000002"
    },
    "supported_parameters": [
     "frequency_penalty",
@@ -20164,7 +20163,7 @@
    "top_provider": {
     "context_length": 131072,
     "is_moderated": false,
-    "max_completion_tokens": 117964
+    "max_completion_tokens": 16384
    }
   },
   {
@@ -23112,8 +23111,8 @@
    "name": "MiniMax: MiniMax M3.1 Flash",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000006",
-    "input_cache_read": "0.000000015",
+    "completion": "0.0000003",
+    "input_cache_read": "0.0000000075",
     "overrides": [
      {
       "completion": "0.0000003",
@@ -23130,7 +23129,7 @@
       "utc_start": 100
      }
     ],
-    "prompt": "0.00000015"
+    "prompt": "0.000000075"
    },
    "reasoning": {
     "default_effort": "max",
@@ -53359,9 +53358,9 @@
    "name": "Z.ai: GLM 5.2",
    "per_request_limits": null,
    "pricing": {
-    "completion": "0.0000052",
-    "input_cache_read": "0.000000055",
-    "prompt": "0.000000065"
+    "completion": "0.00000468",
+    "input_cache_read": "0.0000000715",
+    "prompt": "0.0000000845"
    },
    "reasoning": {
     "default_effort": "high",
