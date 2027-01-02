@@ -11901,10 +11901,10 @@
      "name": "PrimeIntellect | deepseek/deepseek-v4.1-flash-20260910",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000385",
+      "completion": "0.000000565",
       "discount": 0,
-      "input_cache_read": "0.000000002",
-      "prompt": "0.000000096"
+      "input_cache_read": "0.000000003",
+      "prompt": "0.000000141"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -12651,10 +12651,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000156",
+      "completion": "0.0000012",
       "discount": 0,
-      "input_cache_read": "0.0000000091",
-      "prompt": "0.00000039"
+      "input_cache_read": "0.000000007",
+      "prompt": "0.0000003"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -12695,10 +12695,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000156",
+      "completion": "0.0000012",
       "discount": 0,
-      "input_cache_read": "0.0000000091",
-      "prompt": "0.00000039"
+      "input_cache_read": "0.000000007",
+      "prompt": "0.0000003"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -12740,10 +12740,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000312",
+      "completion": "0.0000024",
       "discount": 0,
-      "input_cache_read": "0.0000000182",
-      "prompt": "0.00000078"
+      "input_cache_read": "0.000000014",
+      "prompt": "0.0000006"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -13138,6 +13138,58 @@
      },
      "supports_voice_cloning": false,
      "tag": "digitalocean"
+    },
+    {
+     "context_length": 1048576,
+     "max_completion_tokens": 943718,
+     "max_prompt_tokens": null,
+     "model_id": "deepseek/deepseek-v4.1-flash-1017",
+     "model_name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+     "name": "Doubleword | deepseek/deepseek-v4.1-flash-20261017",
+     "native_tools": {},
+     "pricing": {
+      "completion": "0.00000052",
+      "discount": 0,
+      "input_cache_read": "0.0000000078",
+      "prompt": "0.00000013"
+     },
+     "provider_name": "Doubleword",
+     "quantization": "fp8",
+     "service_tier": null,
+     "supported_parameters": [
+      "frequency_penalty",
+      "include_reasoning",
+      "logit_bias",
+      "max_tokens",
+      "min_p",
+      "parallel_tool_calls",
+      "presence_penalty",
+      "reasoning",
+      "reasoning_effort",
+      "repetition_penalty",
+      "response_format",
+      "seed",
+      "stop",
+      "strict_tool_schemas",
+      "structured_outputs",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_k",
+      "top_p"
+     ],
+     "supports_diarization": false,
+     "supports_image_reference": false,
+     "supports_implicit_caching": true,
+     "supports_multiple_audio_references": false,
+     "supports_tool_choice": {
+      "auto": true,
+      "function": true,
+      "none": true,
+      "required": true
+     },
+     "supports_voice_cloning": false,
+     "tag": "doubleword/fp8"
     },
     {
      "context_length": 1048576,
@@ -14047,10 +14099,10 @@
      "name": "Morph | deepseek/deepseek-v4.1-flash-20261017",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000412",
+      "completion": "0.000000301",
       "discount": 0,
-      "input_cache_read": "0.000000004",
-      "prompt": "0.000000094"
+      "input_cache_read": "0.000000015",
+      "prompt": "0.000000188"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -15410,10 +15462,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000077",
+      "completion": "0.000001",
       "discount": 0,
-      "input_cache_read": "0.0000000039",
-      "prompt": "0.0000001925"
+      "input_cache_read": "0.000000005",
+      "prompt": "0.00000025"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -15453,10 +15505,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000077",
+      "completion": "0.000001",
       "discount": 0,
-      "input_cache_read": "0.0000000039",
-      "prompt": "0.0000001925"
+      "input_cache_read": "0.000000005",
+      "prompt": "0.00000025"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -15497,10 +15549,10 @@
      "name": "BaseTen | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000026",
+      "completion": "0.000002",
       "discount": 0,
-      "input_cache_read": "0.000000013",
-      "prompt": "0.00000065"
+      "input_cache_read": "0.00000001",
+      "prompt": "0.0000005"
      },
      "provider_name": "BaseTen",
      "quantization": "unknown",
@@ -16214,6 +16266,57 @@
      },
      "supports_voice_cloning": false,
      "tag": "doubleword/fp8/us"
+    },
+    {
+     "context_length": 1048576,
+     "max_completion_tokens": 943718,
+     "max_prompt_tokens": null,
+     "model_id": "deepseek/deepseek-v4.1-flash-1214",
+     "model_name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+     "name": "Doubleword | deepseek/deepseek-v4.1-flash-20261214",
+     "native_tools": {},
+     "pricing": {
+      "completion": "0.00000072",
+      "discount": 0,
+      "input_cache_read": "0.0000000036",
+      "prompt": "0.00000018"
+     },
+     "provider_name": "Doubleword",
+     "quantization": "fp8",
+     "service_tier": null,
+     "supported_parameters": [
+      "frequency_penalty",
+      "include_reasoning",
+      "logit_bias",
+      "max_tokens",
+      "min_p",
+      "parallel_tool_calls",
+      "presence_penalty",
+      "reasoning",
+      "reasoning_effort",
+      "repetition_penalty",
+      "response_format",
+      "seed",
+      "stop",
+      "structured_outputs",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_k",
+      "top_p"
+     ],
+     "supports_diarization": false,
+     "supports_image_reference": false,
+     "supports_implicit_caching": true,
+     "supports_multiple_audio_references": false,
+     "supports_tool_choice": {
+      "auto": true,
+      "function": true,
+      "none": true,
+      "required": true
+     },
+     "supports_voice_cloning": false,
+     "tag": "doubleword/fp8/eu"
     },
     {
      "context_length": 1048576,
@@ -17424,10 +17527,10 @@
      "name": "Morph | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000132",
+      "completion": "0.00000018",
       "discount": 0,
-      "input_cache_read": "0.000000008",
-      "prompt": "0.000000105"
+      "input_cache_read": "0.000000011",
+      "prompt": "0.000000145"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -18373,10 +18476,10 @@
      "name": "StreamLake | deepseek/deepseek-v4.1-flash-20261214",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000003",
-      "discount": 0.75,
-      "input_cache_read": "0.0000000015",
-      "prompt": "0.000000075"
+      "completion": "0.00000048",
+      "discount": 0.6,
+      "input_cache_read": "0.0000000024",
+      "prompt": "0.00000012"
      },
      "provider_name": "StreamLake",
      "quantization": "fp8",
@@ -25140,56 +25243,6 @@
      "tag": "inferact-vllm/nvfp4"
     },
     {
-     "context_length": 262144,
-     "max_completion_tokens": 235929,
-     "max_prompt_tokens": null,
-     "model_id": "google/gemma-4-26b-a4b-it",
-     "model_name": "Google: Gemma 4 26B A4B ",
-     "name": "Inworld | google/gemma-4-26b-a4b-it-20260403",
-     "native_tools": {},
-     "pricing": {
-      "completion": "0.000000221",
-      "discount": 0.35,
-      "input_cache_read": "0.00000002275",
-      "prompt": "0.0000000455"
-     },
-     "provider_name": "Inworld",
-     "quantization": "unknown",
-     "service_tier": null,
-     "supported_parameters": [
-      "frequency_penalty",
-      "include_reasoning",
-      "logprobs",
-      "max_tokens",
-      "min_p",
-      "parallel_tool_calls",
-      "presence_penalty",
-      "reasoning",
-      "repetition_penalty",
-      "response_format",
-      "stop",
-      "structured_outputs",
-      "temperature",
-      "tool_choice",
-      "tools",
-      "top_k",
-      "top_logprobs",
-      "top_p"
-     ],
-     "supports_diarization": false,
-     "supports_image_reference": false,
-     "supports_implicit_caching": true,
-     "supports_multiple_audio_references": false,
-     "supports_tool_choice": {
-      "auto": true,
-      "function": true,
-      "none": true,
-      "required": true
-     },
-     "supports_voice_cloning": false,
-     "tag": "inworld/us"
-    },
-    {
      "context_length": 262142,
      "max_completion_tokens": 32768,
      "max_prompt_tokens": null,
@@ -25296,10 +25349,10 @@
      "name": "NextBit | google/gemma-4-26b-a4b-it-20260403",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000225",
-      "discount": 0,
-      "input_cache_read": "0.0000000375",
-      "prompt": "0.000000075"
+      "completion": "0.00000016875",
+      "discount": 0.25,
+      "input_cache_read": "0.000000028125",
+      "prompt": "0.00000005625"
      },
      "provider_name": "NextBit",
      "quantization": "fp4",
@@ -25393,10 +25446,10 @@
      "name": "PrimeIntellect | google/gemma-4-26b-a4b-it-20260403",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000224",
+      "completion": "0.000000086",
       "discount": 0,
-      "input_cache_read": "0.000000031",
-      "prompt": "0.000000062"
+      "input_cache_read": "0.000000012",
+      "prompt": "0.000000024"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "bf16",
@@ -31825,6 +31878,7 @@
      "pricing": {
       "completion": "0.0000075",
       "discount": 0,
+      "input_cache_read": "0.00000015",
       "prompt": "0.0000015"
      },
      "provider_name": "Mistral",
@@ -31849,7 +31903,7 @@
      ],
      "supports_diarization": false,
      "supports_image_reference": false,
-     "supports_implicit_caching": false,
+     "supports_implicit_caching": true,
      "supports_multiple_audio_references": false,
      "supports_tool_choice": {
       "auto": true,
@@ -36447,10 +36501,10 @@
      "name": "Morph | moonshotai/kimi-k3.1-pro-20261023",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000641",
+      "completion": "0.000009091",
       "discount": 0,
-      "input_cache_read": "0.000000122",
-      "prompt": "0.00000099"
+      "input_cache_read": "0.000000173",
+      "prompt": "0.000001405"
      },
      "provider_name": "Morph",
      "quantization": "fp8",
@@ -49153,10 +49207,10 @@
      "name": "BaseTen | openai/gpt-oss-120b",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000385",
+      "completion": "0.0000005",
       "discount": 0,
-      "input_cache_read": "0.000000077",
-      "prompt": "0.000000077"
+      "input_cache_read": "0.0000001",
+      "prompt": "0.0000001"
      },
      "provider_name": "BaseTen",
      "quantization": "fp4",
@@ -49198,10 +49252,10 @@
      "name": "BaseTen | openai/gpt-oss-120b",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000000385",
+      "completion": "0.0000005",
       "discount": 0,
-      "input_cache_read": "0.000000077",
-      "prompt": "0.000000077"
+      "input_cache_read": "0.0000001",
+      "prompt": "0.0000001"
      },
      "provider_name": "BaseTen",
      "quantization": "fp4",
@@ -57776,10 +57830,10 @@
      "name": "PrimeIntellect | qwen/qwen3.8-27b-20260814",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000001299",
+      "completion": "0.000001402",
       "discount": 0,
-      "input_cache_read": "0.000000033",
-      "prompt": "0.00000004"
+      "input_cache_read": "0.000000036",
+      "prompt": "0.000000043"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -57828,10 +57882,10 @@
      "name": "PrimeIntellect | qwen/qwen3.8-27b-20260814",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000001465",
+      "completion": "0.000001582",
       "discount": 0,
-      "input_cache_read": "0.000000033",
-      "prompt": "0.00000016"
+      "input_cache_read": "0.000000036",
+      "prompt": "0.000000173"
      },
      "provider_name": "PrimeIntellect",
      "quantization": "fp8",
@@ -60367,10 +60421,10 @@
      "name": "River | river/river-1-base-20261231",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000005",
+      "completion": "0.0000025",
       "discount": 0,
-      "input_cache_read": "0.0000001",
-      "prompt": "0.000001"
+      "input_cache_read": "0.00000005",
+      "prompt": "0.0000005"
      },
      "provider_name": "River",
      "quantization": "unknown",
@@ -68088,10 +68142,10 @@
      "name": "BaseTen | z-ai/glm-5.3-20260816",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000003388",
+      "completion": "0.0000044",
       "discount": 0,
-      "input_cache_read": "0.0000001078",
-      "prompt": "0.000001078"
+      "input_cache_read": "0.00000014",
+      "prompt": "0.0000014"
      },
      "provider_name": "BaseTen",
      "quantization": "fp4",
@@ -68134,10 +68188,10 @@
      "name": "BaseTen | z-ai/glm-5.3-20260816",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000003388",
+      "completion": "0.0000044",
       "discount": 0,
-      "input_cache_read": "0.0000001078",
-      "prompt": "0.000001078"
+      "input_cache_read": "0.00000014",
+      "prompt": "0.0000014"
      },
      "provider_name": "BaseTen",
      "quantization": "fp4",
@@ -68181,10 +68235,10 @@
      "name": "BaseTen | z-ai/glm-5.3-20260816",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000005082",
+      "completion": "0.0000066",
       "discount": 0,
-      "input_cache_read": "0.0000001617",
-      "prompt": "0.000001617"
+      "input_cache_read": "0.00000021",
+      "prompt": "0.0000021"
      },
      "provider_name": "BaseTen",
      "quantization": "fp8",
@@ -68225,10 +68279,10 @@
      "name": "BaseTen | z-ai/glm-5.3-20260816",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000005082",
+      "completion": "0.0000066",
       "discount": 0,
-      "input_cache_read": "0.0000001617",
-      "prompt": "0.000001617"
+      "input_cache_read": "0.00000021",
+      "prompt": "0.0000021"
      },
      "provider_name": "BaseTen",
      "quantization": "fp8",
@@ -68270,10 +68324,10 @@
      "name": "Cloudflare | z-ai/glm-5.3-20260816",
      "native_tools": {},
      "pricing": {
-      "completion": "0.000002",
+      "completion": "0.0000012",
       "discount": 0,
-      "input_cache_read": "0",
-      "prompt": "0.00000045"
+      "input_cache_read": "0.00000006",
+      "prompt": "0.00000075"
      },
      "provider_name": "Cloudflare",
      "quantization": "unknown",
@@ -69830,6 +69884,50 @@
      "tag": "siliconflow/fp8"
     },
     {
+     "context_length": 1044480,
+     "max_completion_tokens": 131072,
+     "max_prompt_tokens": null,
+     "model_id": "z-ai/glm-5.3",
+     "model_name": "Z.ai: GLM 5.3",
+     "name": "Tenstorrent | z-ai/glm-5.3-20260816",
+     "native_tools": {},
+     "pricing": {
+      "completion": "0.0000025",
+      "discount": 0,
+      "input_cache_read": "0.00000014",
+      "prompt": "0.0000006"
+     },
+     "provider_name": "Tenstorrent",
+     "quantization": "fp8",
+     "service_tier": null,
+     "supported_parameters": [
+      "include_reasoning",
+      "max_tokens",
+      "parallel_tool_calls",
+      "reasoning",
+      "reasoning_effort",
+      "seed",
+      "stop",
+      "temperature",
+      "tool_choice",
+      "tools",
+      "top_k",
+      "top_p"
+     ],
+     "supports_diarization": false,
+     "supports_image_reference": false,
+     "supports_implicit_caching": true,
+     "supports_multiple_audio_references": false,
+     "supports_tool_choice": {
+      "auto": true,
+      "function": false,
+      "none": true,
+      "required": false
+     },
+     "supports_voice_cloning": false,
+     "tag": "tenstorrent/fp8"
+    },
+    {
      "context_length": 1048575,
      "max_completion_tokens": 943717,
      "max_prompt_tokens": null,
@@ -70165,10 +70263,10 @@
      "name": "BaseTen | z-ai/glm-5.3-flash-20260826",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000065",
+      "completion": "0.0000005",
       "discount": 0,
-      "input_cache_read": "0.000000039",
-      "prompt": "0.000000195"
+      "input_cache_read": "0.00000003",
+      "prompt": "0.00000015"
      },
      "provider_name": "BaseTen",
      "quantization": "fp8",
@@ -71168,7 +71266,7 @@
      "name": "Ionstream | z-ai/glm-5.3-flash-20260826",
      "native_tools": {},
      "pricing": {
-      "completion": "0.0000001",
+      "completion": "0.00000012",
       "discount": 0,
       "input_cache_read": "0.00000003",
       "prompt": "0.00000005"
@@ -71620,10 +71718,10 @@
      "name": "OpenInference | z-ai/glm-5.3-flash-20260826",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000045",
+      "completion": "0.00000055",
       "discount": 0,
-      "input_cache_read": "0.000000015",
-      "prompt": "0.0000001"
+      "input_cache_read": "0.00000003",
+      "prompt": "0.00000012"
      },
      "provider_name": "OpenInference",
      "quantization": "fp4",
@@ -71661,6 +71759,49 @@
      },
      "supports_voice_cloning": false,
      "tag": "open-inference/fp4"
+    },
+    {
+     "context_length": 1048576,
+     "max_completion_tokens": 943718,
+     "max_prompt_tokens": null,
+     "model_id": "z-ai/glm-5.3-flash",
+     "model_name": "Z.ai: GLM 5.3 Flash",
+     "name": "Ornn | z-ai/glm-5.3-flash-20260826",
+     "native_tools": {},
+     "pricing": {
+      "completion": "0.0000002",
+      "discount": 0,
+      "input_cache_read": "0.000000013",
+      "prompt": "0.000000058"
+     },
+     "provider_name": "Ornn",
+     "quantization": "fp8",
+     "service_tier": null,
+     "supported_parameters": [
+      "include_reasoning",
+      "logprobs",
+      "max_tokens",
+      "parallel_tool_calls",
+      "reasoning",
+      "reasoning_effort",
+      "response_format",
+      "structured_outputs",
+      "tool_choice",
+      "tools",
+      "top_logprobs"
+     ],
+     "supports_diarization": false,
+     "supports_image_reference": false,
+     "supports_implicit_caching": true,
+     "supports_multiple_audio_references": false,
+     "supports_tool_choice": {
+      "auto": true,
+      "function": true,
+      "none": true,
+      "required": true
+     },
+     "supports_voice_cloning": false,
+     "tag": "ornn/fp8"
     },
     {
      "context_length": 1048576,
@@ -72221,10 +72362,10 @@
      "name": "StreamLake | z-ai/glm-5.3-flash-20260826",
      "native_tools": {},
      "pricing": {
-      "completion": "0.00000033285",
-      "discount": 0.3343,
-      "input_cache_read": "0.000000019971",
-      "prompt": "0.000000099855"
+      "completion": "0.0000003995",
+      "discount": 0.201,
+      "input_cache_read": "0.00000002397",
+      "prompt": "0.00000011985"
      },
      "provider_name": "StreamLake",
      "quantization": "fp8",

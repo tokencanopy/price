@@ -265,3 +265,761 @@ observed_at,source,platform,model_key,variant,region,metric,model_name,old_usd_p
 2027-01-01T18:23:31+00:00,openrouter,Doubleword,zai-org/glm-5.4,nvfp4,,cache_read,Z.ai: GLM 5.4,0.2016,,
 2027-01-01T18:23:31+00:00,openrouter,Doubleword,zai-org/glm-5.4,nvfp4,,input,Z.ai: GLM 5.4,1.12,,
 2027-01-01T18:23:31+00:00,openrouter,Doubleword,zai-org/glm-5.4,nvfp4,,output,Z.ai: GLM 5.4,3.52,,
+2027-01-02T00:39:09+00:00,openrouter,PrimeIntellect,deepseek-ai/deepseek-v4.1-flash,fp8,,input,DeepSeek: DeepSeek V4.1 Flash,0.096,0.141,46.87
+2027-01-02T00:39:09+00:00,openrouter,PrimeIntellect,deepseek-ai/deepseek-v4.1-flash,fp8,,output,DeepSeek: DeepSeek V4.1 Flash,0.385,0.565,46.75
+2027-01-02T00:39:09+00:00,openrouter,PrimeIntellect,deepseek-ai/deepseek-v4.1-flash,fp8,,cache_read,DeepSeek: DeepSeek V4.1 Flash,0.002,0.003,50.0
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,deepseek-ai/deepseek-v4.1-flash-1017,unknown,,input,DeepSeek: DeepSeek V4.1 Flash 1017,0.39,0.3,-23.08
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,deepseek-ai/deepseek-v4.1-flash-1017,unknown,,output,DeepSeek: DeepSeek V4.1 Flash 1017,1.56,1.2,-23.08
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,deepseek-ai/deepseek-v4.1-flash-1017,unknown,,cache_read,DeepSeek: DeepSeek V4.1 Flash 1017,0.0091,0.007,-23.08
+2027-01-02T00:39:09+00:00,openrouter,Doubleword,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,input,DeepSeek: DeepSeek V4.1 Flash 1017,,0.13,
+2027-01-02T00:39:09+00:00,openrouter,Doubleword,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,output,DeepSeek: DeepSeek V4.1 Flash 1017,,0.52,
+2027-01-02T00:39:09+00:00,openrouter,Doubleword,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,cache_read,DeepSeek: DeepSeek V4.1 Flash 1017,,0.0078,
+2027-01-02T00:39:09+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,input,DeepSeek: DeepSeek V4.1 Flash 1017,0.094,0.188,100.0
+2027-01-02T00:39:09+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,output,DeepSeek: DeepSeek V4.1 Flash 1017,0.412,0.301,-26.94
+2027-01-02T00:39:09+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1017,fp8,,cache_read,DeepSeek: DeepSeek V4.1 Flash 1017,0.004,0.015,275.0
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,deepseek-ai/deepseek-v4.1-flash-1214,unknown,,input,DeepSeek: DeepSeek V4.1 Flash 1214,0.1925,0.25,29.87
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,deepseek-ai/deepseek-v4.1-flash-1214,unknown,,output,DeepSeek: DeepSeek V4.1 Flash 1214,0.77,1.0,29.87
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,deepseek-ai/deepseek-v4.1-flash-1214,unknown,,cache_read,DeepSeek: DeepSeek V4.1 Flash 1214,0.0039,0.005,28.21
+2027-01-02T00:39:09+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1214,fp8,,input,DeepSeek: DeepSeek V4.1 Flash 1214,0.105,0.145,38.1
+2027-01-02T00:39:09+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1214,fp8,,output,DeepSeek: DeepSeek V4.1 Flash 1214,0.132,0.18,36.36
+2027-01-02T00:39:09+00:00,openrouter,Morph,deepseek-ai/deepseek-v4.1-flash-1214,fp8,,cache_read,DeepSeek: DeepSeek V4.1 Flash 1214,0.008,0.011,37.5
+2027-01-02T00:39:09+00:00,openrouter,StreamLake,deepseek-ai/deepseek-v4.1-flash-1214,fp8,,input,DeepSeek: DeepSeek V4.1 Flash 1214,0.075,0.12,60.0
+2027-01-02T00:39:09+00:00,openrouter,StreamLake,deepseek-ai/deepseek-v4.1-flash-1214,fp8,,output,DeepSeek: DeepSeek V4.1 Flash 1214,0.3,0.48,60.0
+2027-01-02T00:39:09+00:00,openrouter,StreamLake,deepseek-ai/deepseek-v4.1-flash-1214,fp8,,cache_read,DeepSeek: DeepSeek V4.1 Flash 1214,0.0015,0.0024,60.0
+2027-01-02T00:39:09+00:00,openrouter,NextBit,google/gemma-4-26b-a4b-it,fp4,,input,Google: Gemma 4 26B A4B ,0.075,0.05625,-25.0
+2027-01-02T00:39:09+00:00,openrouter,NextBit,google/gemma-4-26b-a4b-it,fp4,,output,Google: Gemma 4 26B A4B ,0.225,0.16875,-25.0
+2027-01-02T00:39:09+00:00,openrouter,NextBit,google/gemma-4-26b-a4b-it,fp4,,cache_read,Google: Gemma 4 26B A4B ,0.0375,0.028125,-25.0
+2027-01-02T00:39:09+00:00,openrouter,PrimeIntellect,google/gemma-4-26b-a4b-it,bf16,,input,Google: Gemma 4 26B A4B ,0.062,0.024,-61.29
+2027-01-02T00:39:09+00:00,openrouter,PrimeIntellect,google/gemma-4-26b-a4b-it,bf16,,output,Google: Gemma 4 26B A4B ,0.224,0.086,-61.61
+2027-01-02T00:39:09+00:00,openrouter,PrimeIntellect,google/gemma-4-26b-a4b-it,bf16,,cache_read,Google: Gemma 4 26B A4B ,0.031,0.012,-61.29
+2027-01-02T00:39:09+00:00,openrouter,Mistral,mistralai/mistral-medium-3.5-128b,unknown,,cache_read,Mistral: Mistral Medium 3.5,,0.15,
+2027-01-02T00:39:09+00:00,openrouter,Morph,moonshotai/kimi-k3.1-pro,fp8,,input,MoonshotAI: Kimi K3.1 Pro,0.99,1.405,41.92
+2027-01-02T00:39:09+00:00,openrouter,Morph,moonshotai/kimi-k3.1-pro,fp8,,output,MoonshotAI: Kimi K3.1 Pro,6.41,9.091,41.83
+2027-01-02T00:39:09+00:00,openrouter,Morph,moonshotai/kimi-k3.1-pro,fp8,,cache_read,MoonshotAI: Kimi K3.1 Pro,0.122,0.173,41.8
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,openai/gpt-oss-120b,fp4,,input,OpenAI: gpt-oss-120b,0.077,0.1,29.87
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,openai/gpt-oss-120b,fp4,,output,OpenAI: gpt-oss-120b,0.385,0.5,29.87
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,openai/gpt-oss-120b,fp4,,cache_read,OpenAI: gpt-oss-120b,0.077,0.1,29.87
+2027-01-02T00:39:09+00:00,openrouter,PrimeIntellect,qwen/qwen3.8-27b,fp8,,input,Qwen: Qwen3.8 27B,0.04,0.043,7.5
+2027-01-02T00:39:09+00:00,openrouter,PrimeIntellect,qwen/qwen3.8-27b,fp8,,output,Qwen: Qwen3.8 27B,1.299,1.402,7.93
+2027-01-02T00:39:09+00:00,openrouter,PrimeIntellect,qwen/qwen3.8-27b,fp8,,cache_read,Qwen: Qwen3.8 27B,0.033,0.036,9.09
+2027-01-02T00:39:09+00:00,openrouter,River,riverai-org/river-1-base,unknown,,input,River: River-1 Base,1.0,0.5,-50.0
+2027-01-02T00:39:09+00:00,openrouter,River,riverai-org/river-1-base,unknown,,output,River: River-1 Base,5.0,2.5,-50.0
+2027-01-02T00:39:09+00:00,openrouter,River,riverai-org/river-1-base,unknown,,cache_read,River: River-1 Base,0.1,0.05,-50.0
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,zai-org/glm-5.3,fp4,,input,Z.ai: GLM 5.3,1.078,1.4,29.87
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,zai-org/glm-5.3,fp4,,output,Z.ai: GLM 5.3,3.388,4.4,29.87
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,zai-org/glm-5.3,fp4,,cache_read,Z.ai: GLM 5.3,0.1078,0.14,29.87
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,zai-org/glm-5.3,fp8,,input,Z.ai: GLM 5.3,1.617,2.1,29.87
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,zai-org/glm-5.3,fp8,,output,Z.ai: GLM 5.3,5.082,6.6,29.87
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,zai-org/glm-5.3,fp8,,cache_read,Z.ai: GLM 5.3,0.1617,0.21,29.87
+2027-01-02T00:39:09+00:00,openrouter,Cloudflare,zai-org/glm-5.3,unknown,,input,Z.ai: GLM 5.3,0.45,0.75,66.67
+2027-01-02T00:39:09+00:00,openrouter,Cloudflare,zai-org/glm-5.3,unknown,,output,Z.ai: GLM 5.3,2.0,1.2,-40.0
+2027-01-02T00:39:09+00:00,openrouter,Cloudflare,zai-org/glm-5.3,unknown,,cache_read,Z.ai: GLM 5.3,,0.06,
+2027-01-02T00:39:09+00:00,openrouter,Tenstorrent,zai-org/glm-5.3,fp8,,input,Z.ai: GLM 5.3,,0.6,
+2027-01-02T00:39:09+00:00,openrouter,Tenstorrent,zai-org/glm-5.3,fp8,,output,Z.ai: GLM 5.3,,2.5,
+2027-01-02T00:39:09+00:00,openrouter,Tenstorrent,zai-org/glm-5.3,fp8,,cache_read,Z.ai: GLM 5.3,,0.14,
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,zai-org/glm-5.3-flash,fp8,,input,Z.ai: GLM 5.3 Flash,0.195,0.15,-23.08
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,zai-org/glm-5.3-flash,fp8,,output,Z.ai: GLM 5.3 Flash,0.65,0.5,-23.08
+2027-01-02T00:39:09+00:00,openrouter,BaseTen,zai-org/glm-5.3-flash,fp8,,cache_read,Z.ai: GLM 5.3 Flash,0.039,0.03,-23.08
+2027-01-02T00:39:09+00:00,openrouter,Ionstream,zai-org/glm-5.3-flash,nvfp4,,output,Z.ai: GLM 5.3 Flash,0.1,0.12,20.0
+2027-01-02T00:39:09+00:00,openrouter,OpenInference,zai-org/glm-5.3-flash,fp4,,input,Z.ai: GLM 5.3 Flash,0.1,0.12,20.0
+2027-01-02T00:39:09+00:00,openrouter,OpenInference,zai-org/glm-5.3-flash,fp4,,output,Z.ai: GLM 5.3 Flash,0.45,0.55,22.22
+2027-01-02T00:39:09+00:00,openrouter,OpenInference,zai-org/glm-5.3-flash,fp4,,cache_read,Z.ai: GLM 5.3 Flash,0.015,0.03,100.0
+2027-01-02T00:39:09+00:00,openrouter,Ornn,zai-org/glm-5.3-flash,fp8,,input,Z.ai: GLM 5.3 Flash,,0.058,
+2027-01-02T00:39:09+00:00,openrouter,Ornn,zai-org/glm-5.3-flash,fp8,,output,Z.ai: GLM 5.3 Flash,,0.2,
+2027-01-02T00:39:09+00:00,openrouter,Ornn,zai-org/glm-5.3-flash,fp8,,cache_read,Z.ai: GLM 5.3 Flash,,0.013,
+2027-01-02T00:39:09+00:00,openrouter,StreamLake,zai-org/glm-5.3-flash,fp8,,input,Z.ai: GLM 5.3 Flash,0.099855,0.11985,20.02
+2027-01-02T00:39:09+00:00,openrouter,StreamLake,zai-org/glm-5.3-flash,fp8,,output,Z.ai: GLM 5.3 Flash,0.33285,0.3995,20.02
+2027-01-02T00:39:09+00:00,openrouter,StreamLake,zai-org/glm-5.3-flash,fp8,,cache_read,Z.ai: GLM 5.3 Flash,0.019971,0.02397,20.02
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,southeastasia,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,brazilsouth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,eastus2,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,westeurope,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,southindia,output,Azure OpenAI GPT5,48.0,72.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,koreacentral,output,Azure OpenAI GPT5,36.0,54.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,centralus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,westus3,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,germanywestcentral,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,polandcentral,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,swedencentral,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,italynorth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,koreacentral,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,uksouth,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,spaincentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,norwayeast,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,southafricanorth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,switzerlandwest,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,usgovarizona,output,Azure OpenAI GPT5,41.25,61.875,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,qatarcentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,westus3,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,westus3,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,uaenorth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,usgovarizona,input,Azure OpenAI GPT5,5.5,6.875,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,southindia,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,southeastasia,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,brazilsouth,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,southindia,input,Azure OpenAI GPT5,0.96,1.2,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,norwayeast,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,westus3,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,westus2,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,centralus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,swedencentral,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,polandcentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,westus,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,westeurope,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,japaneast,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,westus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,westus2,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,uksouth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,southeastasia,output,Azure OpenAI GPT5,24.0,33.0,37.5
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,polandcentral,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,germanywestcentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,westcentralus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,polandcentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,canadacentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,usgovarizona,input,Azure OpenAI GPT5,0.55,0.6875,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,eastus,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,italynorth,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,southcentralus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,switzerlandwest,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,westus,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,francecentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,centralus,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,spaincentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,westus2,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,eastus,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,canadaeast,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,francecentral,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,canadaeast,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,canadaeast,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,swedencentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,canadaeast,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,spaincentral,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,westeurope,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,spaincentral,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,eastus2,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,polandcentral,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,switzerlandnorth,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,norwayeast,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,germanywestcentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,norwayeast,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,brazilsouth,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,norwayeast,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,centralus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,italynorth,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,southcentralus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,japaneast,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,northcentralus,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,westcentralus,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,brazilsouth,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,switzerlandnorth,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,norwayeast,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,japaneast,input,Azure OpenAI GPT5,0.96,1.2,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,uaenorth,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,switzerlandwest,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,southcentralus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,westus2,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,swedencentral,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,northcentralus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,brazilsouth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,francecentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,francecentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,southindia,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,japanwest,input,Azure OpenAI GPT5,0.48,0.6,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,southeastasia,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,polandcentral,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,southindia,output,Azure OpenAI GPT5,36.0,54.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,westeurope,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,southeastasia,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,usgovvirginia,output,Azure OpenAI GPT5,27.5,41.25,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,westus3,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,brazilsouth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,swedencentral,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,italynorth,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,japanwest,input,Azure OpenAI GPT5,0.96,1.2,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,germanywestcentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,eastus,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,koreacentral,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,southeastasia,output,Azure OpenAI GPT5,36.0,49.5,37.5
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,northcentralus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,switzerlandnorth,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,japaneast,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,westus2,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,switzerlandnorth,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,polandcentral,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,westeurope,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,westus3,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,koreacentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,koreacentral,input,Azure OpenAI GPT5,9.6,12.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,eastus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,westcentralus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,westcentralus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,norwayeast,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,southeastasia,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,swedencentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,brazilsouth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,eastus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,norwayeast,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,southindia,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,swedencentral,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,southafricanorth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,canadacentral,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,swedencentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,uksouth,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,uksouth,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,centralus,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,westeurope,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,japaneast,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,switzerlandnorth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,westcentralus,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,spaincentral,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,italynorth,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,japanwest,output,Azure OpenAI GPT5,48.0,72.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,spaincentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,australiaeast,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,southcentralus,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,australiaeast,input,Azure OpenAI GPT5,9.6,12.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,westcentralus,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,westeurope,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,southindia,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,francecentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,germanywestcentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,switzerlandnorth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,norwayeast,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,southafricanorth,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,westus2,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,australiaeast,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,westus2,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,canadaeast,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,westus,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,westus2,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,canadaeast,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,switzerlandwest,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,uksouth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,koreacentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,southeastasia,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,francecentral,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,koreacentral,input,Azure OpenAI GPT5,0.48,0.6,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,eastus2,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,southcentralus,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,japaneast,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,malaysiawest,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,eastus,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,westus2,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,eastus2,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,westus,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,westus3,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,southcentralus,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,southeastasia,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,francecentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,southindia,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,polandcentral,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,northcentralus,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,westeurope,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,southeastasia,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,uksouth,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,koreacentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,canadacentral,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,westeurope,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,italynorth,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,southcentralus,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,italynorth,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,italynorth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,italynorth,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,japaneast,output,Azure OpenAI GPT5,36.0,54.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,swedencentral,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,westus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,southcentralus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,southindia,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,southindia,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,southafricanorth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,switzerlandwest,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,westeurope,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,italynorth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,westus2,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,japanwest,output,Azure OpenAI GPT5,36.0,54.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,canadacentral,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,switzerlandwest,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,centralus,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,japaneast,output,Azure OpenAI GPT5,24.0,36.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,southafricanorth,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,westus2,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,canadaeast,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,swedencentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,centralus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,swedencentral,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,francecentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,norwayeast,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,westus,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,japaneast,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,swedencentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,canadacentral,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,spaincentral,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,swedencentral,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,australiaeast,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,eastus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,canadacentral,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,canadaeast,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,koreacentral,input,Azure OpenAI GPT5,0.96,1.2,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,southindia,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,polandcentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,uksouth,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,westcentralus,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,canadacentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,westeurope,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,centralus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,westus3,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,westus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,australiaeast,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,westus3,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,eastus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,swedencentral,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,polandcentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,westus2,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,koreacentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,polandcentral,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,switzerlandwest,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,japaneast,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,japaneast,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,westus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,southindia,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,westus,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,southcentralus,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,eastus2,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,usgovvirginia,input,Azure OpenAI GPT5,0.55,0.6875,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,southindia,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,westus,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,switzerlandnorth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,centralus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,germanywestcentral,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,southeastasia,output,Azure OpenAI GPT5,48.0,66.0,37.5
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,westeurope,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,brazilsouth,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,switzerlandnorth,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,italynorth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,koreacentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,westcentralus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,koreacentral,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,northcentralus,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,usgovvirginia,output,Azure OpenAI GPT5,41.25,61.875,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,southcentralus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,westcentralus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,koreacentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,westcentralus,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,japanwest,input,Azure OpenAI GPT5,4.8,6.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,northcentralus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,australiaeast,input,Azure OpenAI GPT5,0.96,1.2,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,southafricanorth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,polandcentral,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,northcentralus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,italynorth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,eastus,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,southindia,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,uaenorth,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,westus2,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,westus2,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,switzerlandwest,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,westeurope,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,japanwest,output,Azure OpenAI GPT5,24.0,36.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,polandcentral,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,eastus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,westus3,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,francecentral,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,westcentralus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,westcentralus,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,southeastasia,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,westus3,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,australiaeast,input,Azure OpenAI GPT5,4.8,6.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,norwayeast,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,japaneast,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,southafricanorth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,germanywestcentral,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,germanywestcentral,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,malaysiawest,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,canadaeast,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,westus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,eastus,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,switzerlandnorth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,koreacentral,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,westcentralus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,koreacentral,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,usgovvirginia,input,Azure OpenAI GPT5,1.1,1.375,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,eastus2,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,southcentralus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,centralus,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,southindia,input,Azure OpenAI GPT5,0.48,0.6,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,westus3,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,switzerlandnorth,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,southafricanorth,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,southcentralus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,australiaeast,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,southeastasia,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,switzerlandnorth,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,uksouth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,eastus2,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,westcentralus,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,uaenorth,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,southcentralus,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,norwayeast,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,usgovarizona,input,Azure OpenAI GPT5,1.1,1.375,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,australiaeast,output,Azure OpenAI GPT5,24.0,36.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,westus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,spaincentral,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,japaneast,input,Azure OpenAI GPT5,0.48,0.6,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,brazilsouth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,southcentralus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,eastus2,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,italynorth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,japaneast,input,Azure OpenAI GPT5,4.8,6.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,japanwest,input,Azure OpenAI GPT5,9.6,12.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,italynorth,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,eastus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,koreacentral,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,canadaeast,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,southcentralus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,polandcentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,westus2,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,francecentral,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,japaneast,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,centralus,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,southcentralus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,centralus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,eastus2,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,southcentralus,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,westeurope,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,spaincentral,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,westus3,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,norwayeast,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,westus2,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,northcentralus,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,norwayeast,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,uksouth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,switzerlandnorth,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,koreacentral,output,Azure OpenAI GPT5,48.0,72.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,japaneast,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,southeastasia,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,westus2,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,australiaeast,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,australiaeast,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,westus3,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,koreacentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,qatarcentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,switzerlandnorth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,westeurope,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,canadacentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,norwayeast,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,eastus2,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,germanywestcentral,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,centralus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,westus2,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,switzerlandwest,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,northcentralus,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,eastus2,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,swedencentral,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,westus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,eastus,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,southindia,input,Azure OpenAI GPT5,0.96,1.2,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,centralus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,switzerlandnorth,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,norwayeast,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,eastus2,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,switzerlandnorth,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,polandcentral,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,francecentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,brazilsouth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,westcentralus,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,southafricanorth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,southeastasia,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,westcentralus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,koreacentral,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,eastus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,eastus,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,italynorth,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,brazilsouth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,italynorth,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,francecentral,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,uaenorth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,westus2,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,germanywestcentral,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,usgovarizona,input,Azure OpenAI GPT5,11.0,13.75,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,francecentral,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,westeurope,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,southindia,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,southindia,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,southindia,input,Azure OpenAI GPT5,9.6,12.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,japaneast,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,southcentralus,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,germanywestcentral,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,qatarcentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,australiaeast,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,usgovvirginia,input,Azure OpenAI GPT5,11.0,13.75,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,brazilsouth,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,australiaeast,input,Azure OpenAI GPT5,0.96,1.2,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,eastus2,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,eastus2,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,japaneast,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,brazilsouth,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,polandcentral,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,uaenorth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,norwayeast,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,westus,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,centralus,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,northcentralus,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,swedencentral,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,canadacentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,westus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,australiaeast,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,norwayeast,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,switzerlandwest,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,uksouth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,switzerlandnorth,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,australiaeast,output,Azure OpenAI GPT5,36.0,54.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,westeurope,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,westus,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,uksouth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,uksouth,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,uaenorth,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,westcentralus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,australiaeast,input,Azure OpenAI GPT5,0.48,0.6,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,westcentralus,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,germanywestcentral,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,eastus2,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,qatarcentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,germanywestcentral,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,uaenorth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,polandcentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,northcentralus,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,switzerlandwest,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,swedencentral,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,germanywestcentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,southcentralus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,southafricanorth,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,francecentral,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,switzerlandnorth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,westeurope,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,canadacentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,malaysiawest,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,northcentralus,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,southindia,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,brazilsouth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,germanywestcentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,northcentralus,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,eastus,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,southcentralus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,norwayeast,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,southeastasia,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,westus3,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,westus3,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,southeastasia,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,brazilsouth,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,australiaeast,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,westus3,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,westus3,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,polandcentral,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,spaincentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,eastus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,japaneast,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,eastus,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,southeastasia,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,southcentralus,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,westeurope,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,japanwest,input,Azure OpenAI GPT5,0.96,1.2,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,westus2,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,germanywestcentral,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,northcentralus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,switzerlandwest,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,spaincentral,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,centralus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,italynorth,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,centralus,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,koreacentral,input,Azure OpenAI GPT5,9.6,12.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,southindia,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,qatarcentral,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,eastus2,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,westus2,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,westus3,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,uaenorth,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,eastus,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,francecentral,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,japaneast,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,eastus2,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,southeastasia,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,westcentralus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,koreacentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,canadaeast,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,spaincentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,canadaeast,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,westcentralus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,malaysiawest,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,centralus,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,italynorth,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,japaneast,input,Azure OpenAI GPT5,9.6,12.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,centralus,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,canadaeast,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,spaincentral,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,switzerlandnorth,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,westcentralus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,centralus,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,southeastasia,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,uksouth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,westus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,norwayeast,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,koreacentral,output,Azure OpenAI GPT5,24.0,36.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,francecentral,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,centralus,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,francecentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,southindia,input,Azure OpenAI GPT5,4.8,6.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,francecentral,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,australiaeast,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,westus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,koreacentral,input,Azure OpenAI GPT5,4.8,6.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,eastus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,westus2,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,germanywestcentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,eastus,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,swedencentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,eastus2,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,polandcentral,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,polandcentral,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,switzerlandnorth,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,eastus2,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,uaenorth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,northcentralus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,westus2,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,swedencentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,southcentralus,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,switzerlandnorth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,southeastasia,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,centralus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,southcentralus,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,northcentralus,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,australiaeast,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,northcentralus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,centralus,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,northcentralus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,australiaeast,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,spaincentral,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,southafricanorth,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,italynorth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,westeurope,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,switzerlandnorth,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,uaenorth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,westus3,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,southafricanorth,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,norwayeast,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,uaenorth,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,spaincentral,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,italynorth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,canadacentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,norwayeast,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,northcentralus,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,germanywestcentral,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,southafricanorth,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,spaincentral,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,westus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,southindia,input,Azure OpenAI GPT5,9.6,12.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,eastus,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,westus,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,northcentralus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,switzerlandnorth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,eastus2,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,spaincentral,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,germanywestcentral,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,southafricanorth,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,westcentralus,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,polandcentral,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,westus3,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,norwayeast,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,uaenorth,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,westus2,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,japaneast,output,Azure OpenAI GPT5,48.0,72.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,eastus2,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,southindia,output,Azure OpenAI GPT5,24.0,36.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,westus,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,germanywestcentral,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp dz,5.6 sol ShortCo Inp PP DZ,australiaeast,input,Azure OpenAI GPT5,9.6,12.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,westus,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,eastus,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,spaincentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,southeastasia,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,italynorth,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,canadacentral,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,italynorth,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,switzerlandwest,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco inp fl gl,56sol LoCo Inp Fl Gl,uksouth,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,francecentral,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,italynorth,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,spaincentral,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,norwayeast,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,westcentralus,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,swedencentral,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,polandcentral,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,japanwest,input,Azure OpenAI GPT5,9.6,12.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,francecentral,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,southeastasia,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,germanywestcentral,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,westeurope,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,canadacentral,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp dz,5.6 sol ShortCo Cd Inp PP DZ,switzerlandnorth,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,francecentral,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,canadaeast,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std dz,5.6 sol LongCo Opt Std DZ,swedencentral,output,Azure OpenAI GPT5,33.0,49.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,japaneast,input,Azure OpenAI GPT5,9.6,12.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,polandcentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,southcentralus,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,swedencentral,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,eastus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,usgovarizona,output,Azure OpenAI GPT5,27.5,41.25,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,germanywestcentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,northcentralus,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,uksouth,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,uaenorth,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,australiaeast,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,uaenorth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,canadaeast,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,usgovvirginia,input,Azure OpenAI GPT5,5.5,6.875,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,switzerlandwest,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,northcentralus,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,malaysiawest,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,westeurope,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,westeurope,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,spaincentral,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,westus3,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,spaincentral,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,spaincentral,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,northcentralus,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,italynorth,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,eastus2,output,Azure OpenAI GPT5,44.0,66.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,switzerlandwest,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,eastus2,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std dz,5.6 sol LongCo Inp Std DZ,spaincentral,input,Azure OpenAI GPT5,8.8,11.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,northcentralus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std gl,5.6 sol ShortCo Inp Std Gl,eastus2,input,Azure OpenAI GPT5,4.0,5.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,westeurope,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco cd inp fl gl,56sol LoCo Cd Inp Fl Gl,centralus,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco opt fl gl,56sol ShCo Opt Fl Gl,francecentral,output,Azure OpenAI GPT5,10.0,15.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,southafricanorth,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,westus,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,spaincentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp dz,5.6 sol ShortCo Opt PP DZ,australiaeast,output,Azure OpenAI GPT5,48.0,72.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp pp gl,5.6 sol ShortCo Cd Inp PP Gl,canadacentral,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,malaysiawest,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco inp std gl,5.6 sol LongCo Inp Std Gl,polandcentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std gl,5.6 sol LongCo Cd Inp Std Gl,westus3,input,Azure OpenAI GPT5,0.8,1.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,japaneast,input,Azure OpenAI GPT5,0.96,1.2,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,francecentral,input,Azure OpenAI GPT5,0.88,1.1,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std gl,5.6 sol ShortCo Opt Std Gl,swedencentral,output,Azure OpenAI GPT5,20.0,30.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std dz,5.6 sol ShortCo Cd Inp Std DZ,francecentral,input,Azure OpenAI GPT5,0.44,0.55,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,germanywestcentral,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco opt std gl,5.6 sol LongCo Opt Std Gl,qatarcentral,output,Azure OpenAI GPT5,30.0,45.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol loco opt fl gl,56sol LoCo Opt Fl Gl,germanywestcentral,output,Azure OpenAI GPT5,15.0,22.5,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt std dz,5.6 sol ShortCo Opt Std DZ,switzerlandnorth,output,Azure OpenAI GPT5,22.0,33.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp std dz,5.6 sol ShortCo Inp Std DZ,westcentralus,input,Azure OpenAI GPT5,4.4,5.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco inp fl gl,56sol ShCo Inp Fl Gl,canadacentral,input,Azure OpenAI GPT5,2.0,2.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco cd inp std gl,5.6 sol ShortCo Cd Inp Std Gl,australiaeast,input,Azure OpenAI GPT5,0.4,0.5,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco opt pp gl,5.6 sol ShortCo Opt PP Gl,southeastasia,output,Azure OpenAI GPT5,40.0,60.0,50.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol shortco inp pp gl,5.6 sol ShortCo Inp PP Gl,swedencentral,input,Azure OpenAI GPT5,8.0,10.0,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|56sol shco cd inp fl gl,56sol ShCo Cd Inp Fl Gl,westus3,input,Azure OpenAI GPT5,0.2,0.25,25.0
+2027-01-02T00:39:09+00:00,azure,Azure Foundry,azure:azure openai gpt5|5.6 sol longco cd inp std dz,5.6 sol LongCo Cd Inp Std DZ,koreacentral,input,Azure OpenAI GPT5,0.96,1.2,25.0
+2027-01-02T00:39:09+00:00,openrouter,Inworld,google/gemma-4-26b-a4b-it,unknown,,cache_read,Google: Gemma 4 26B A4B ,0.02275,,
+2027-01-02T00:39:09+00:00,openrouter,Inworld,google/gemma-4-26b-a4b-it,unknown,,input,Google: Gemma 4 26B A4B ,0.0455,,
+2027-01-02T00:39:09+00:00,openrouter,Inworld,google/gemma-4-26b-a4b-it,unknown,,output,Google: Gemma 4 26B A4B ,0.221,,
